@@ -1,6 +1,6 @@
 import requests
 
-URL_ORIGINAL = "http://lmdns.online/get.php?username=4x6cXF&password=ehfxdp&type=m3u_plus&output=m3u8"
+URL_ORIGINAL = "http://lmdns.online/get.php?username=k5p6eg&password=egmeyw&type=m3u_plus&output=m3u8"
 GROUP_NAME = 'group-title="EVENTOS"'
 
 response = requests.get(URL_ORIGINAL)
