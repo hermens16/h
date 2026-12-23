@@ -342,7 +342,7 @@ https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlis
 #EXTINF:-1 tvg-id="TV Brasil.br" tvg-logo="https://cdn.technettv.com/channel/12972/logo_256_1684133882.png" group-title="TV ABERTA",TV BELTRÃO - PR
 https://video04.logicahost.com.br/tvbeltrao/tvbeltrao/playlist.m3u8
 #EXTINF:-1 tvg-id="TVE.br" tvg-logo="https://pbs.twimg.com/profile_images/927523078690787328/cY2qU7jK_400x400.jpg" group-title="TV ABERTA",TV BRASIL | TVE - RS
-http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="TVE.br" tvg-name="TVE RS" tvg-logo="http://stolm.live/lives/CANAIS%20ABERTOS/TVE.png" group-title="TV ABERTA",TVE RS
 http://dnslm.online:80/k5p6eg/egmeyw/100042.m3u8
 ############## ESPORTES ############## ############## ESPORTES ############## ESPORTES ############## ############## ESPORTES ############## ESPORTES ############## ############## ESPORTES ############## ESPORTES ############## ############## ESPORTES
@@ -444,13 +444,13 @@ http://dnslm.online:80/k5p6eg/egmeyw/89888.m3u8
 http://dnslm.online:80/k5p6eg/egmeyw/89891.m3u8
 #EXTINF:-1 tvg-id="Paramountplus4.br" tvg-name="CONMEBOL PARAMOUNT+ 4" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/7/74/CONMEBOL_logo_%282017%29.png?20181206113831" group-title="ESPORTES",CONMEBOL PARAMOUNT+ 4
 http://dnslm.online:80/k5p6eg/egmeyw/89894.m3u8
-#EXTINF:-1 tvg-id="Like.br" tvg-name="NOSSO FUTEBOL 1" tvg-logo="http://stolime.cc/lives/ESPORTES/NOSSO%20FUTEBOL.png" group-title="ESPORTES",NOSSO FUTEBOL 1
+#EXTINF:-1 tvg-id="Like.br" tvg-name="NOSSO FUTEBOL 1" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Nosso+Futebol+1" group-title="ESPORTES",NOSSO FUTEBOL 1
 http://dnslm.online:80/k5p6eg/egmeyw/101247.m3u8
-#EXTINF:-1 tvg-id="Like.br" tvg-name="NOSSO FUTEBOL 2" tvg-logo="http://stolime.cc/lives/ESPORTES/NOSSO%20FUTEBOL.png" group-title="ESPORTES",NOSSO FUTEBOL 2
+#EXTINF:-1 tvg-id="Like.br" tvg-name="NOSSO FUTEBOL 2" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Nosso+Futebol+2" group-title="ESPORTES",NOSSO FUTEBOL 2
 http://dnslm.online:80/k5p6eg/egmeyw/101246.m3u8
-#EXTINF:-1 tvg-id="Like.br" tvg-name="NOSSO FUTEBOL 3" tvg-logo="http://stolime.cc/lives/ESPORTES/NOSSO%20FUTEBOL.png" group-title="ESPORTES",NOSSO FUTEBOL 3
+#EXTINF:-1 tvg-id="Like.br" tvg-name="NOSSO FUTEBOL 3" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Nosso+Futebol+3" group-title="ESPORTES",NOSSO FUTEBOL 3
 http://dnslm.online:80/k5p6eg/egmeyw/101245.m3u8
-#EXTINF:-1 tvg-id="Like.br" tvg-name="NOSSO FUTEBOL 4" tvg-logo="http://stolime.cc/lives/ESPORTES/NOSSO%20FUTEBOL.png" group-title="ESPORTES",NOSSO FUTEBOL 4
+#EXTINF:-1 tvg-id="Like.br" tvg-name="NOSSO FUTEBOL 4" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Nosso+Futebol+4" group-title="ESPORTES",NOSSO FUTEBOL 4
 http://dnslm.online:80/k5p6eg/egmeyw/101244.m3u8
 #EXTINF:-1 tvg-id="Like.br" tvg-name="ELEVEN SPORTS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/eleven-sports-pt.png" group-title="ESPORTES",ELEVEN SPORTS
 http://dnslm.online:80/k5p6eg/egmeyw/303824.m3u8
@@ -481,7 +481,7 @@ http://dnslm.online:80/k5p6eg/egmeyw/303944.m3u8
 #EXTINF:-1 tvg-id="SPORT TV6 HD.pt" tvg-name="SPORT TV 6" tvg-logo="https://i.imgur.com/qmlQkyI.png" group-title="ESPORTES",SPORT TV 6
 http://dnslm.online:80/k5p6eg/egmeyw/101063.m3u8
 #EXTINF:-1 tvg-id="Like.br" tvg-name="ATITUDE NEW" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/1f9944bb95a94d7647e65a9db18322f0.webp" group-title="ESPORTES",ATITUDE NEW
-https://stmv1.transmissaodigital.com/tvatitudenew/tvatitudenew/chunklist_w1602126404.m3u8
+https://stmv1.transmissaodigital.com/tvatitudenew/tvatitudenew/playlist.m3u8
 #EXTINF:-1 tvg-id="PonTV.br" tvg-logo="https://i.imgur.com/kySWaiL.png" group-title="ESPORTES",PONTV
 https://video01.soultv.com.br/pontepreta/pontepreta/playlist.m3u8
 #EXTINF:-1 tvg-id="Like.br" tvg-name="DUBAI SPORTS 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Dubai_Sports_logo_2023.png?20240503162027" group-title="ESPORTES",DUBAI SPORTS 1
@@ -1290,7 +1290,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=465
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1296
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="INFANTIL",TOON GOOGLES TG BRASIL | RUNTIME
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5442
-#EXTINF:-1 tvg-id="TVR.br" tvg-logo="https://d14vd6r4ppsx57.cloudfront.net/media/brand/logo_CERTP_PNG__MOAFOfq.png" group-title="INFANTIL",TV R | BRASIL
+#EXTINF:-1 tvg-id="TVR.br" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=TV+R" group-title="INFANTIL",TV R | BRASIL
 https://video01.soultv.com.br/tvr/tvr/playlist.m3u8
 ###### MÚSICA #### MÚSICA ######### MÚSICA ######### MÚSICA ############# MÚSICA #### MÚSICA ######### MÚSICA ######### MÚSICA ############# MÚSICA #### MÚSICA ######### MÚSICA ######### MÚSICA #######
 #EXTINF:-1 tvg-id="BIS HD.br" tvg-name="BIS" tvg-logo="https://logodownload.org/wp-content/uploads/2017/11/canal-bis-logo-1.png" group-title="MÚSICA",BIS
@@ -1382,9 +1382,9 @@ https://raw.githubusercontent.com/hermens16/h/main/lives/capelinhadefatima.m3u8
 #EXTINF:-1 tvg-logo="https://santuariodelourdes.com.br/wp-content/uploads/2024/09/logo_.svg" group-title="RELIGIOSO",SANTUÁRIO DE LOURDES | FRANÇA
 https://raw.githubusercontent.com/hermens16/h/main/lives/santuariodelourdes.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK_jCNbceti3SBZ8HNcQSPucbBHrrIXd42uw&s" group-title="RELIGIOSO",VATICANO NEWS | ITÁLIA
-https://raw.githubusercontent.com/hermens16/h/main/lives/vaticanonews.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://2.bp.blogspot.com/-_dd2iUWnC5g/VInYEyE7vxI/AAAAAAAApf0/_PqOXtc3Pss/s1600/ORBE21-nuevo.png" group-title="RELIGIOSO",CANAL ORBE 21 | ARGENTINA
-https://stream.arcast.net:4443/canal21/ngrp:canal21_all/chunklist_w414405230_b2211840.m3u8
+https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i1.sndcdn.com/avatars-000007641838-272w7q-t500x500.jpg" group-title="RELIGIOSO",CATHOLIC TV | EUA
 https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/playlist_1.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/59/EWTN_Logo_Deutschland.png" group-title="RELIGIOSO",EWTN | ESPANHA
@@ -1395,7 +1395,7 @@ https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/fragments/live-1000/in
 https://600f07e114306.streamlock.net/PadrePioTV/livestream/chunklist_w1247999103.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1432120702057033731/i2aYFPZ3_400x400.jpg" group-title="RELIGIOSO",VISIÓN TV | GUATEMALA
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
-#EXTINF:-1 tvg-logo="https://tvfamilia.com/wp-content/uploads/2020/07/New-LOGO-TVF-1-300x300.png" group-title="RELIGIOSO",TV FAMÍLIA | COLÔMBIA
+#EXTINF:-1 tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=TV+Familia" group-title="RELIGIOSO",TV FAMÍLIA | COLÔMBIA
 https://59d39900ebfb8.streamlock.net/tvfamilia_480p/tvfamilia_480p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2021/08/Assistir-KURIAKOS-CINE-Ao-Vivo-live-vipotv.png" group-title="RELIGIOSO",KURIAKOS CINE | PORTUGAL
 https://w2.manasat.com/kcine/smil:kcine.smil/chunklist_w1266159905_b1548000_sleng.m3u8
@@ -1408,7 +1408,7 @@ https://w1.manasat.com/ktv/smil:ktv.smil/chunklist_w1820360697_b3048000_sleng.m3
 #EXTINF:-1 tvg-id="FonteTV.br" tvg-logo="https://cdn.technettv.com/channel/12937/logo_256_1684130878.png" group-title="RELIGIOSO",CRISTO VIVE
 https://cdn.live.br1.jmvstream.com/w/LVW-10893/ngrp:LVW10893_gYHYD18Dqy_all/chunklist_b4259840.m3u8
 #EXTINF:-1 tvg-id="FonteTV.br" tvg-logo="https://i.imgur.com/Ez1nnbc.png" group-title="RELIGIOSO",FONTE TV
-http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
+https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/9ec2c361a5ce07ba0f7987bcd36dbb1d.webp" group-title="RELIGIOSO",GOSPEL MOVIE
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/5cfae87cb8a191172ff08ff1b13c3c05.webp" group-title="RELIGIOSO",GOSPEL MUSIC
@@ -1524,7 +1524,7 @@ https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
 http://dnslm.online:80/k5p6eg/egmeyw/95502.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LLOjkCJ.png" group-title="VARIEDADES",CLOUDING TV - PA
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://coletiva.net/sites/coletiva/assets/images/coletiva_tv.png" group-title="VARIEDADES",COLETIVA TV
+#EXTINF:-1 tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Coletiva+TV" group-title="VARIEDADES",COLETIVA TV
 https://video02.logicahost.com.br/coletivatv/coletivatv/playlist.m3u8
 #EXTINF:-1 tvg-id="demaistv.br" tvg-logo="http://www.cxtv.com.br/img/Tvs/Logo/5a0ca2ab1c68adcde7bf577af87071b8.jpg" group-title="VARIEDADES",D+ TV - SP
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
@@ -1684,7 +1684,7 @@ https://cloud1.cdnseguro.com:20038/stream?1705519584684
 #EXTINF:-1 tvg-id="Like.br" tvg-logo="https://img.radios.com.br/radio/lg/radio13493_1683819867.jpg" group-title="RÁDIO",ITAPOAN 97.5 FM | SALVADOR - BA
 https://cast.radiu.live:9300/stream?1705523628515
 #EXTINF:-1 tvg-id="Like.br" tvg-logo="https://i.imgur.com/ruCJs06.png" group-title="RÁDIO",BAND FM | SP
-https://19803.live.streamtheworld.com/BANDFM_SPAAC.aac?dist=radios.com.br&1735919808989
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC.aac
 #EXTINF:-1 tvg-id="Like.br" tvg-logo="https://i.imgur.com/fPeO9hi.png" group-title="RÁDIO",BANDNEWS FM | SP
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.aac?dist=radios.com.br&1735919872327
 #EXTINF:-1 tvg-id="Like.br" tvg-logo="https://i.imgur.com/vfYMS0k.png" group-title="RÁDIO",CULTURA DO PARÁ
