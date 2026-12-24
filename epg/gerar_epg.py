@@ -14,6 +14,15 @@ FONTES = {
 }
 # nome na lista = fonte:codigo da fonte (o primeiro com programacao vale)
 MAPA = """
+IMPERIAL TV - MA=M:br#tv-imperial
+TV PANTANAL - MT=M:br#tv-pantanal
+TV SÃO LUIS - MA=M:br#tv-s-o-luis
+TVE RS=M:TVERS.br@SD
+TV BRASIL | TVE - RS=M:TVERS.br@SD
+SYFY=M:SyfyLatinAmerica.us@Brazil
+BOOMERANG=M:br#boomerang-hd
+ZOOMOO=M:br#zoomoo-hd
+TV FELIZ=M:br#tv-feliz-hd
 GLOBO=M:TVGloboRiodeJaneiro.br@SD R:GLOBORJ
 TV BAHIA - BA=M:TVBahia.br@HD M:br#tv-bahia-hd R:GLOBORJ
 TV GAZETA DE ALAGOAS - AL=M:br#tv-gazeta-de-alagoas M:br#tv-gazeta-alagoas-hd R:GLOBORJ
@@ -45,7 +54,7 @@ TV FRONTEIRA PAULISTA - SP=M:br#tv-fronteira M:TVGloboSaoPaulo.br@SD R:GLOBORJ
 TV TEM SJRP - SP=M:TVGloboSaoPaulo.br@SD R:GLOBORJ
 EPTV CAMPINAS - SP=M:TVGloboSaoPaulo.br@SD R:GLOBORJ
 EPTV CENTRAL - SP=M:TVGloboSaoPaulo.br@SD R:GLOBORJ
-EPTV RIBEIRÃO PRETO - MG=M:EPTVSuldeMinas.br@SD R:GLOBORJ
+EPTV RIBEIRÃO PRETO - SP=M:EPTVSuldeMinas.br@SD R:GLOBORJ
 TV GLOBO - RJ=M:TVGloboRiodeJaneiro.br@SD R:GLOBORJ
 TV RIO SUL - RJ=M:TVRioSul.br@SD R:GLOBORJ
 INTERTV ALTO LITORAL - RJ=M:InterTVAltoLitoral.br@SD R:GLOBORJ
@@ -170,13 +179,23 @@ que se sem me te of the vs x""".split())
 MEIO = MINUSC | set("como entre sobre contra quando desde onde with from versus pelos pelas numa pra seu sua los las del for and não".split())
 SIGLAS = set("""ESPN HBO UFC NBA NFL NHL DAZN EUA UOL CSI NCIS RIT AMC AXN EPTV ISTV AWTV UTV AG TVE TVI TVCOM
 SIC RBA EUTV STZ RTP SESC SENAI IMPD VEJA+ II III IV VI VII VIII IX XX XXI USA MMA PFL WWE FIFA UEFA BATV IURD
-TVA UNISUL UFOP UESB HGTV KTO EWTN DPA BET ACM CNBC CBN EBC OAB STF INSS SUS GP DJ MC VIP FM AM""".split())
+TVA UNISUL UFOP UESB HGTV KTO EWTN DPA BET ACM CNBC CBN EBC OAB STF INSS SUS GP DJ MC VIP FM AM
+GE FX SBN KKTV RS TG AÇ EWTN UFOP CNB SDP INT DVD ID TVC TVE XXX DAC NGT""".split())
 ESPECIAIS = {"icarly": "iCarly", "macgyver": "MacGyver", "masterchef": "MasterChef", "wandavision": "WandaVision",
              "disneyplus": "DisneyPlus", "pontv": "PonTV", "conectv": "ConecTV", "brazitv": "BraziTV", "tv+pet": "TV+Pet",
              "webtv": "WebTV", "ararutv": "AraruTV", "kidsmais": "KidsMais", "zoomoo": "ZooMoo", "bandnews": "BandNews",
              "petlovers": "PetLovers", "urbandocs": "UrbanDocs", "ondemand": "OnDemand", "caze": "Cazé",
              "ducktales": "DuckTales", "thundercats": "ThunderCats", "cor-de-rosa": "Cor-de-Rosa", "redetv": "RedeTV",
-             "videonews": "VideoNews", "videobrasil": "VideoBrasil", "luis": "Luís"}
+             "videonews": "VideoNews", "videobrasil": "VideoBrasil", "luis": "Luís",
+             "dogtv": "DogTV", "trutv": "truTV", "portatv": "PortaTV", "intertv": "InterTV", "brasil:": "Brasil",
+             "inuyasha": "InuYasha", "adorocinema": "AdoroCinema", "failarmy": "FailArmy", "tiktok": "TikTok",
+             "sportv": "SporTV", "nsports": "NSports", "sportynet": "SportyNet", "moviesphere": "MovieSphere",
+             "netmovies": "NetMovies", "mytime": "MyTime", "naturetime": "NatureTime", "rupaul's": "RuPaul's",
+             "wtj": "WTJ", "brasileirinhas": "Brasileirinhas", "onlyfans": "OnlyFans", "petropolis": "Petrópolis",
+             "politica": "Política", "euronews": "Euronews", "h&h": "H&H", "a&e": "A&E", "fbi": "FBI", "bis": "BIS", "catve2": "Catve2", "j3news": "J3News", "kfood": "KFood",
+             "eteimoso": "ETeimoso", "jojo’s": "JoJo’s", "bojack": "BoJack", "familia": "Família", "reconcavo": "Recôncavo",
+             "cicero": "Cícero", "parana": "Paraná", "cuiaba": "Cuiabá", "curuça": "Curuçá", "paroquia": "Paróquia",
+             "paranavai": "Paranavaí", "maceio": "Maceió"}
 
 
 def capitalizar(s):
@@ -208,7 +227,7 @@ def capitalizar(s):
 
 def nome_bonito(nome):
     s = capitalizar(re.sub(r",(?=[^\W\d])", ", ", nome).upper())
-    s = s.replace("TV a Folha", "TV A Folha").replace("TV a Critica", "TV A Crítica")
+    s = s.replace("TV a Folha", "TV A Folha").replace("TV Tem ", "TV TEM ").replace("XXX a ", "XXX A ").replace("TV a Critica", "TV A Crítica")
     # sigla do estado no fim: "TV Brusque - SC"
     return re.sub(r"( - (?:Gazeta )?)([A-Za-z]{2})$", lambda m: m[1] + m[2].upper(), s)
 
@@ -259,7 +278,7 @@ def main(saida):
     mapa = {}
     for l in MAPA.strip().splitlines():
         nome, alvos = l.rsplit("=", 1)
-        mapa[nome] = [x for x in re.split(r" (?=[RMPVC]:)", alvos)]
+        mapa[slug(nome)] = [x for x in re.split(r" (?=[RMPVC]:)", alvos)]
 
     canais, real, aviso = {}, 0, 0
     linhas = open("h.m3u8", encoding="utf-8").read().splitlines()
@@ -270,9 +289,9 @@ def main(saida):
         tid = (re.search(r'tvg-id="([^"]*)"', l) or [0, ""])[1]
         nome = re.split(r'",', l)[-1].strip()
         pluto = re.fullmatch(r"[0-9a-f]{24}", tid)
-        if nome in mapa and not pluto:
+        if slug(nome) in mapa and not pluto:
             cid, progs = slug(nome), {}
-            for alvo in mapa[nome]:
+            for alvo in mapa[slug(nome)]:
                 novos = dados[alvo[0]].get(alvo[2:], {})
                 if sum(z > AGORA for z, _ in novos.values()) > 3:
                     # a primeira fonte tem prioridade; as outras so preenchem buracos
@@ -322,4 +341,5 @@ def main(saida):
     print("programacao real:", real, "| avisos fixos:", aviso)
 
 
-main(sys.argv[1])
+if __name__ == "__main__":
+    main(sys.argv[1])
