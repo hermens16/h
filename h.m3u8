@@ -1,57 +1,57 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/hermens16/guia/epg/guia.xml.gz" x-tvg-url="https://raw.githubusercontent.com/hermens16/guia/epg/guia.xml.gz"
-#EXTINF:-1 tvg-id="Jogos.do.dia" tvg-name="JOGOS DO DIA" tvg-logo="http://stolm.live/lives/WEBPLAYER/PLAY-LOGO.png" group-title="EVENTOS",Jogos do Dia
+#EXTINF:-1 tvg-id="h-evento-01" tvg-name="JOGOS DO DIA" tvg-logo="http://stolm.live/lives/WEBPLAYER/PLAY-LOGO.png" group-title="EVENTOS",Jogos do Dia
 http://69.67.151.137:80/k5p6eg/egmeyw/89806.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[09:55] Al-Khaleej x Al-Ittihad" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[09:55] Al-Khaleej x Al-Ittihad
+#EXTINF:-1 tvg-id="h-evento-02" tvg-name="[09:55] Al-Khaleej x Al-Ittihad" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[09:55] Al-Khaleej x Al-Ittihad
 http://69.67.151.137:80/k5p6eg/egmeyw/506922.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[12:15] Al-Ahli x Al-Faysaly" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[12:15] Al-Ahli x Al-Faysaly
+#EXTINF:-1 tvg-id="h-evento-03" tvg-name="[12:15] Al-Ahli x Al-Faysaly" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[12:15] Al-Ahli x Al-Faysaly
 http://69.67.151.137:80/k5p6eg/egmeyw/506923.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[14:00] Galatasaray x Rizespor" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[14:00] Galatasaray x Rizespor
+#EXTINF:-1 tvg-id="h-evento-04" tvg-name="[14:00] Galatasaray x Rizespor" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[14:00] Galatasaray x Rizespor
 http://69.67.151.137:80/k5p6eg/egmeyw/506924.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[14:30] Al-Nassr x Al-Qadsiah" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[14:30] Al-Nassr x Al-Qadsiah
+#EXTINF:-1 tvg-id="h-evento-05" tvg-name="[14:30] Al-Nassr x Al-Qadsiah" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[14:30] Al-Nassr x Al-Qadsiah
 http://69.67.151.137:80/k5p6eg/egmeyw/506925.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[16:30] Bayern de Munique x Paderborn" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[16:30] Bayern de Munique x Paderborn
+#EXTINF:-1 tvg-id="h-evento-06" tvg-name="[16:30] Bayern de Munique x Paderborn" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[16:30] Bayern de Munique x Paderborn
 http://69.67.151.137:80/k5p6eg/egmeyw/506926.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[16:45] Bologna x Roma" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[16:45] Bologna x Roma
+#EXTINF:-1 tvg-id="h-evento-07" tvg-name="[16:45] Bologna x Roma" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[16:45] Bologna x Roma
 http://69.67.151.137:80/k5p6eg/egmeyw/506927.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[16:45] Toulouse x PSG" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[16:45] Toulouse x PSG
+#EXTINF:-1 tvg-id="h-evento-08" tvg-name="[16:45] Toulouse x PSG" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[16:45] Toulouse x PSG
 http://69.67.151.137:80/k5p6eg/egmeyw/506928.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[17:00] Sheffield United x West Ham" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[17:00] Sheffield United x West Ham
+#EXTINF:-1 tvg-id="h-evento-09" tvg-name="[17:00] Sheffield United x West Ham" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[17:00] Sheffield United x West Ham
 http://69.67.151.137:80/k5p6eg/egmeyw/506929.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-10" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506930.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-11" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506931.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-12" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506932.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-13" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506933.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-14" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506934.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-15" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506935.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-16" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506936.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-17" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506937.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-18" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506938.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-19" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506939.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-20" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506940.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-21" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506941.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-22" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506942.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-23" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506943.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-24" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506944.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-25" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506945.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-26" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506946.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
+#EXTINF:-1 tvg-id="h-evento-27" tvg-name="Informações em Breve" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",Informações em Breve
 http://69.67.151.137:80/k5p6eg/egmeyw/506947.m3u8
 ## 📺 TV WEB BRASIL
 ## 👩🏽‍💻 Editor: HeRmEnS RoDrIgUeS

@@ -1,3 +1,4 @@
+import re
 import sys
 import requests
 
@@ -24,6 +25,9 @@ while i < len(linhas):
             antes, nome = partes
             nome = nome_bonito(nome.strip())  # Primeira Letra Maiuscula
             linha = f"{antes},{nome}"
+
+        # codigo fixo por posicao, para o guia EPG
+        linha = re.sub(r'tvg-id="[^"]*"', 'tvg-id="h-evento-%02d"' % (len(eventos) // 2 + 1), linha, count=1)
 
         eventos.append(linha)
 
