@@ -165,6 +165,54 @@ def slug(s):
     return "h-" + re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
+MINUSC = set("""de da do das dos e a o as os em no na nos nas com para por pelo pela ou ao aos à às um uma
+que se sem me te of the vs x""".split())
+MEIO = MINUSC | set("como entre sobre contra quando desde onde with from versus pelos pelas numa pra seu sua los las del for and não".split())
+SIGLAS = set("""ESPN HBO UFC NBA NFL NHL DAZN EUA UOL CSI NCIS RIT AMC AXN EPTV ISTV AWTV UTV AG TVE TVI TVCOM
+SIC RBA EUTV STZ RTP SESC SENAI IMPD VEJA+ II III IV VI VII VIII IX XX XXI USA MMA PFL WWE FIFA UEFA BATV IURD
+TVA UNISUL UFOP UESB HGTV KTO EWTN DPA BET ACM CNBC CBN EBC OAB STF INSS SUS GP DJ MC VIP FM AM""".split())
+ESPECIAIS = {"icarly": "iCarly", "macgyver": "MacGyver", "masterchef": "MasterChef", "wandavision": "WandaVision",
+             "disneyplus": "DisneyPlus", "pontv": "PonTV", "conectv": "ConecTV", "brazitv": "BraziTV", "tv+pet": "TV+Pet",
+             "webtv": "WebTV", "ararutv": "AraruTV", "kidsmais": "KidsMais", "zoomoo": "ZooMoo", "bandnews": "BandNews",
+             "petlovers": "PetLovers", "urbandocs": "UrbanDocs", "ondemand": "OnDemand", "caze": "Cazé",
+             "ducktales": "DuckTales", "thundercats": "ThunderCats", "cor-de-rosa": "Cor-de-Rosa", "redetv": "RedeTV",
+             "videonews": "VideoNews", "videobrasil": "VideoBrasil", "luis": "Luís"}
+
+
+def capitalizar(s):
+    """Primeira letra maiuscula e o resto minusculo, preservando siglas."""
+    if "_" in s and " " not in s:
+        s = s.replace("_", " ")
+    letras = [c for c in s if c.isalpha()]
+    gritado = len(letras) > 2 and sum(c.isupper() for c in letras) / len(letras) > 0.8
+    saida, inicio = [], True
+    for w in s.split():
+        nucleo = re.sub(r"^\W+|\W+$", "", w)
+        baixo = nucleo.lower()
+        novo = nucleo
+        if nucleo and gritado:
+            sigla = nucleo in SIGLAS or (len(nucleo) > 1 and not re.search(r"[AEIOUYÀ-Ý]", nucleo)
+                                         and nucleo not in ("MR", "DR", "SR", "JR", "ST", "MS", "VS"))
+            if baixo in ESPECIAIS:
+                novo = ESPECIAIS[baixo]
+            elif baixo in MINUSC and not inicio:
+                novo = baixo
+            elif not sigla and not re.search(r"\d|\.\w", nucleo):
+                novo = re.sub(r"(^|[-/])(\w)", lambda m: m[1] + m[2].upper(), baixo)
+        elif nucleo and nucleo.islower() and (not saida or (len(nucleo) > 2 and baixo not in MEIO)):
+            novo = nucleo[0].upper() + nucleo[1:]
+        saida.append(w.replace(nucleo, novo, 1) if nucleo else w)
+        inicio = w[-1] in ":-–|!?/"
+    return " ".join(saida)
+
+
+def nome_bonito(nome):
+    s = capitalizar(re.sub(r",(?=[^\W\d])", ", ", nome).upper())
+    s = s.replace("TV a Folha", "TV A Folha").replace("TV a Critica", "TV A Crítica")
+    # sigla do estado no fim: "TV Brusque - SC"
+    return re.sub(r"( - (?:Gazeta )?)([A-Za-z]{2})$", lambda m: m[1] + m[2].upper(), s)
+
+
 def hora(t):
     t = t.strip()
     f = "%Y%m%d%H%M%S %z" if " " in t else "%Y%m%d%H%M%S"
@@ -242,12 +290,13 @@ def main(saida):
         cid = tid if pluto else slug(nome)
         if cid in canais:
             continue
+        bonito = nome_bonito(nome)
         if grupo in ("DESENHOS 24H", "SÉRIES", "ANIME & TOKUSATSU"):
-            titulo = nome + " - 24 horas"
+            titulo = bonito + " - 24 Horas"
         elif grupo == "ADULTO":
-            titulo = "Programação adulta"
+            titulo = "Programação Adulta"
         else:
-            titulo = "Programação " + nome
+            titulo = "Programação " + bonito
         ini = AGORA.astimezone(BR).replace(hour=0, minute=0, second=0, microsecond=0)
         canais[cid] = (nome, {ini + timedelta(hours=6 * i): (ini + timedelta(hours=6 * i + 6), [
             ("title", titulo), ("desc", "Grade de programação não disponível para este canal.")])
@@ -256,7 +305,7 @@ def main(saida):
 
     tv = ET.Element("tv", {"generator-info-name": "hermens16/h"})
     for cid, (nome, _) in canais.items():
-        ET.SubElement(ET.SubElement(tv, "channel", id=cid), "display-name").text = nome
+        ET.SubElement(ET.SubElement(tv, "channel", id=cid), "display-name").text = nome_bonito(nome)
     for cid, (_, progs) in canais.items():
         fim = None
         for a in sorted(progs):
@@ -267,7 +316,7 @@ def main(saida):
             p = ET.SubElement(tv, "programme", start=a.astimezone(BR).strftime("%Y%m%d%H%M%S %z"),
                               stop=z.astimezone(BR).strftime("%Y%m%d%H%M%S %z"), channel=cid)
             for t, v in campos:
-                ET.SubElement(p, t, lang="pt").text = v
+                ET.SubElement(p, t, lang="pt").text = v if t == "desc" else capitalizar(v)
     with gzip.open(saida, "wb") as f:
         ET.ElementTree(tv).write(f, encoding="utf-8", xml_declaration=True)
     print("programacao real:", real, "| avisos fixos:", aviso)
