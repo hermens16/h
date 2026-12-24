@@ -8389,6 +8389,8 @@ https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8
 https://video05.logicahost.com.br/ararutv/ararutv/chunklist_w1006447719.m3u8
 #EXTINF:-1 tvg-id="h-tv-zoom-rj" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/gNt3xcI.png" group-title="VARIEDADES",TV Zoom - RJ
 https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tv-aldeia-rj" tvg-name="TV Aldeia - RJ" tvg-logo="https://i.imgur.com/rsfnv4Z.png" group-title="VARIEDADES",TV Aldeia - RJ
+https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 #EXTINF:-1 tvg-id="h-clouding-tv-pa" tvg-logo="https://i.imgur.com/LLOjkCJ.png" group-title="VARIEDADES",Clouding TV - PA
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-marajoara-pa" tvg-name="TV Marajoara - PA" tvg-logo="https://i.imgur.com/9d9vBN7.png" group-title="VARIEDADES",TV Marajoara - PA
@@ -8417,8 +8419,6 @@ https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-j-sid-ba" tvg-logo="https://i.imgur.com/yy8uBPW.png" group-title="VARIEDADES",TV J.SID - BA
 https://video05.logicahost.com.br/tvjsid/tvjsid/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tv-aldeia-ac" tvg-name="TV Aldeia - AC" tvg-logo="https://i.imgur.com/rsfnv4Z.png" group-title="VARIEDADES",TV Aldeia - AC
-https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-maanaim-es" tvg-name="TV Maanaim - ES" tvg-logo="https://i.imgur.com/PZhdHvf.png" group-title="VARIEDADES",TV Maanaim - ES
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 #EXTINF:-1 tvg-id="h-tv-guarapari-es" tvg-name="TV Guarapari - ES" tvg-logo="https://i.imgur.com/eDNzwK0.png" group-title="VARIEDADES",TV Guarapari - ES
