@@ -1,3 +1,8 @@
+# DESLIGADO em 24/12/2026.
+# Os links do YouTube vencem em poucas horas e so abrem na internet que os gerou.
+# Para religar, apague as 4 primeiras linhas.
+raise SystemExit(0)
+
 import subprocess
 import os
 
