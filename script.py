@@ -1,4 +1,8 @@
+import sys
 import requests
+
+sys.path.insert(0, "epg")
+from gerar_epg import nome_bonito
 
 URL_ORIGINAL = "http://lmdns.online/get.php?username=k5p6eg&password=egmeyw&type=m3u_plus&output=m3u8"
 GROUP_NAME = 'group-title="EVENTOS"'
@@ -18,7 +22,7 @@ while i < len(linhas):
 
         if len(partes) == 2:
             antes, nome = partes
-            nome = nome.strip().upper()  # CONVERTE PARA MAIÚSCULO
+            nome = nome_bonito(nome.strip())  # Primeira Letra Maiuscula
             linha = f"{antes},{nome}"
 
         eventos.append(linha)
@@ -61,4 +65,4 @@ lista_final = cabecalho + eventos + resto
 with open("h.m3u8", "w", encoding="utf-8") as f:
     f.write("\n".join(lista_final))
 
-print("EVENTOS atualizados e convertidos para MAIÚSCULO com sucesso!")
+print("EVENTOS atualizados com sucesso!")
