@@ -224,10 +224,13 @@ def main(saida):
         if nome in mapa and not pluto:
             cid, progs = slug(nome), {}
             for alvo in mapa[nome]:
-                progs = dados[alvo[0]].get(alvo[2:], {})
-                if sum(z > AGORA for z, _ in progs.values()) > 3:
-                    break
-                progs = {}
+                novos = dados[alvo[0]].get(alvo[2:], {})
+                if sum(z > AGORA for z, _ in novos.values()) > 3:
+                    # a primeira fonte tem prioridade; as outras so preenchem buracos
+                    usados = [(a, v[0]) for a, v in progs.items()]
+                    for a, v in novos.items():
+                        if all(v[0] <= i or a >= f for i, f in usados):
+                            progs[a] = v
         else:
             cid, progs = tid, dados["R"].get(tid, {}) if tid else {}
         if progs:
