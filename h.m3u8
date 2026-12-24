@@ -69,9 +69,9 @@ http://dnslm.online:80/k5p6eg/egmeyw/95649.m3u8
 http://dnslm.online:80/k5p6eg/egmeyw/95470.m3u8
 #EXTINF:-1 tvg-id="Tvcultura.br" tvg-name="CULTURA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Cultura_logo_2013.svg/960px-Cultura_logo_2013.svg.png" group-title="TV ABERTA",CULTURA
 http://dnslm.online:80/k5p6eg/egmeyw/89900.m3u8
-#EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Cultura+Fast" group-title="TV ABERTA",CULTURA FAST
+#EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast" tvg-logo="https://images.pluto.tv/channels/62e010e6cd663f0007e57dc8/colorLogoPNG.png" group-title="TV ABERTA",CULTURA FAST
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
-#EXTINF:-1 tvg-id="CanalUOL.br" tvg-name="Canal UOL" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Canal+UOL" group-title="TV ABERTA",CANAL UOL
+#EXTINF:-1 tvg-id="CanalUOL.br" tvg-name="Canal UOL" tvg-logo="https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png" group-title="TV ABERTA",CANAL UOL
 https://video24.mais.uol.com.br/live/6146.m3u8
 #EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="VEJA+ TV" tvg-logo="https://i.imgur.com/n0pxHo4.png" group-title="TV ABERTA",VEJA+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
@@ -372,7 +372,7 @@ http://dnslm.online:80/k5p6eg/egmeyw/90328.m3u8
 http://dnslm.online:80/k5p6eg/egmeyw/90320.m3u8
 #EXTINF:-1 tvg-id="Sportv3.br" tvg-name="SPORTV 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/SporTV3_2021.png/500px-SporTV3_2021.png" group-title="ESPORTES",SPORTV 3
 http://dnslm.online:80/k5p6eg/egmeyw/90324.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ge Fast" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=ge+Fast" group-title="ESPORTES",GE FAST
+#EXTINF:-1 tvg-id="geTV.br" tvg-name="ge tv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Logo_GE_TV.svg/500px-Logo_GE_TV.svg.png" group-title="ESPORTES",GE TV
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Bandsports.br" tvg-name="BAND SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4f/BandSports_logo_2024.png/revision/latest/scale-to-width-down/1000?cb=20240220013218" group-title="ESPORTES",BAND SPORTS
 http://dnslm.online:80/k5p6eg/egmeyw/89828.m3u8
