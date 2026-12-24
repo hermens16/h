@@ -944,7 +944,7 @@ https://video-auth5.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvirea
 https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="A Feiticeira" tvg-logo="https://images.pluto.tv/channels/631fa8dd7f25240007099a40/colorLogoPNG.png" group-title="SÉRIES",A FEITICEIRA
 https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8
-#EXTINF:-1 tvg-id="BETPlutoTV.us" tvg-name="BET Pluto TV" tvg-logo="https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1784064875197.png" group-title="SÉRIES",BET PLUTO TV
+#EXTINF:-1 tvg-id="BETPlutoTV.us" tvg-name="BET" tvg-logo="https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1784064875197.png" group-title="SÉRIES",BET
 https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Charmed: Jovens Bruxas" tvg-logo="https://images.pluto.tv/channels/67f9602ee173fa5664fafae8/colorLogoPNG_1747333127716.png" group-title="SÉRIES",CHARMED: JOVENS BRUXAS
 https://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8
@@ -952,7 +952,7 @@ https://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8
 https://jmp2.uk/plu-64e501eec630a900088ed0f8.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cocoricó" tvg-logo="https://images.pluto.tv/channels/62d969fd8451a30007f0fd94/colorLogoPNG.png" group-title="SÉRIES",COCORICÓ
 https://jmp2.uk/plu-62d969fd8451a30007f0fd94.m3u8
-#EXTINF:-1 tvg-id="ComedyCentralPlutoTV.us" tvg-name="Comedy Central Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png" group-title="SÉRIES",COMEDY CENTRAL PLUTO TV
+#EXTINF:-1 tvg-id="ComedyCentralPlutoTV.us" tvg-name="Comedy Central" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png" group-title="SÉRIES",COMEDY CENTRAL
 https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
 #EXTINF:-1 tvg-id="CSIMiami.us" tvg-name="CSI: Miami" tvg-logo="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png" group-title="SÉRIES",CSI: MIAMI
 https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8
@@ -1129,7 +1129,7 @@ https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
 https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
 #EXTINF:-1 tvg-id="ProntosocorroHistoriasDeEmergencia.us" tvg-name="Pronto-socorro: Histórias De Emergência" tvg-logo="https://images.pluto.tv/channels/61bb72a7bf8c520007a8fd27/colorLogoPNG.png" group-title="DOCUMENTÁRIOS",PRONTO-SOCORRO: HISTÓRIAS DE EMERGÊNCIA
 https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
-#EXTINF:-1 tvg-id="SmithsonianChannelPlutoTV.us" tvg-name="Smithsonian Channel Pluto TV" tvg-logo="https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png" group-title="DOCUMENTÁRIOS",SMITHSONIAN CHANNEL PLUTO TV
+#EXTINF:-1 tvg-id="SmithsonianChannelPlutoTV.us" tvg-name="Smithsonian Channel" tvg-logo="https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png" group-title="DOCUMENTÁRIOS",SMITHSONIAN CHANNEL
 https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us" tvg-name="The Pet Collective" tvg-logo="https://images.pluto.tv/channels/5f515ebac01c0f00080e8439/colorLogoPNG.png" group-title="DOCUMENTÁRIOS",THE PET COLLECTIVE
 https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8
@@ -1603,7 +1603,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-xiaomi/p
 https://video03.logicahost.com.br/tvrockhd/tvrockhd/playlist.m3u8
 #EXTINF:-1 tvg-id="MTVBiggestPop.us" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" group-title="MÚSICA",MTV BIGGEST POP
 https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
-#EXTINF:-1 tvg-id="MTVPlutoTV.us" tvg-name="MTV Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png" group-title="MÚSICA",MTV PLUTO TV
+#EXTINF:-1 tvg-id="MTVPlutoTV.us" tvg-name="MTV" tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png" group-title="MÚSICA",MTV
 https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
 #EXTINF:-1 tvg-id="MTVRocks.us" tvg-name="MTV Rocks" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png" group-title="MÚSICA",MTV ROCKS
 https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
@@ -1683,9 +1683,9 @@ https://srv1.zcast.com.br/anderson7754/anderson7754/playlist.m3u8
 https://cdn.jmvstream.com/w/LVW-10631/LVW10631_1bPdW6WyOP/chunklist.m3u8
 #EXTINF:-1 tvg-id="Cançao Nova.pt" tvg-logo="https://i.imgur.com/wacTreN.png" group-title="RELIGIOSO",CANÇÃO NOVA | PORTUGAL
 https://5c643ed5107b7.streamlock.net/cancaonova/CancaoNova.stream_720p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Exterior_of_Bas%C3%ADlica_de_Nossa_Senhora_do_Ros%C3%A1rio_%28F%C3%A1tima%29_close-up_23.jpg/500px-Exterior_of_Bas%C3%ADlica_de_Nossa_Senhora_do_Ros%C3%A1rio_%28F%C3%A1tima%29_close-up_23.jpg" group-title="RELIGIOSO",SANTUÁRIO DE FÁTIMA | PORTUGAL
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u26ea.png" group-title="RELIGIOSO",SANTUÁRIO DE FÁTIMA | PORTUGAL
 https://raw.githubusercontent.com/hermens16/h/main/lives/santuariodefatima.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/1_Capelinha_das_Apari%C3%A7%C3%B5es_Santu%C3%A1rio_de_F%C3%A1tima_IMG_9767_1.jpg/500px-1_Capelinha_das_Apari%C3%A7%C3%B5es_Santu%C3%A1rio_de_F%C3%A1tima_IMG_9767_1.jpg" group-title="RELIGIOSO",CAPELINHA DAS APARIÇÕES | PORTUGAL
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u271d.png" group-title="RELIGIOSO",CAPELINHA DAS APARIÇÕES | PORTUGAL
 https://raw.githubusercontent.com/hermens16/h/main/lives/capelinhadefatima.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QHH61PS.png" group-title="RELIGIOSO",SANTUÁRIO DE LOURDES | FRANÇA
 https://raw.githubusercontent.com/hermens16/h/main/lives/santuariodelourdes.m3u8
@@ -1703,7 +1703,7 @@ https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/fragments/live-1000/in
 https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1432120702057033731/i2aYFPZ3_400x400.jpg" group-title="RELIGIOSO",VISIÓN TV | GUATEMALA
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
-#EXTINF:-1 tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=TV+Familia" group-title="RELIGIOSO",TV FAMÍLIA | COLÔMBIA
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f64f.png" group-title="RELIGIOSO",TV FAMÍLIA | COLÔMBIA
 https://59d39900ebfb8.streamlock.net/tvfamilia_480p/tvfamilia_480p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2021/08/Assistir-KURIAKOS-CINE-Ao-Vivo-live-vipotv.png" group-title="RELIGIOSO",KURIAKOS CINE | PORTUGAL
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
