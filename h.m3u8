@@ -707,6 +707,8 @@ https://womensnetwork-vizio.amagi.tv/playlist.m3u8
 https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="h-x-games-tv-ingles" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=X+Games+TV" group-title="ESPORTES",X Games TV | Inglês
 https://linear-916.frequency.stream/mt/vizio/916/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="h-pickleball-now-ingles" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/timesgroup/Pickleball400x200.png" group-title="ESPORTES",Pickleball Now | Inglês
+https://amg00790-amg00790c3-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00790-amg00790c3-amgplt0173/playlist.m3u8?coppa=0&network_name=Times%20Global%20Broadcasting%20Co.%20Ltd.
 #EXTINF:-1 tvg-id="h-bbc-top-gear-frances" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=BBC+Top+Gear" group-title="ESPORTES",BBC Top Gear | Francês
 https://amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="h-fifa-mais-frances" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=FIFA%2B" group-title="ESPORTES",FIFA+ | Francês
@@ -737,6 +739,12 @@ https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedotvauta-rakutende/cb553d1e726c678e9cd43d67d3ef42a0df2416fc087a8d6933fb4b926bc10f41f4e2a581b212bb785d9914ce1c553f080132c0099c3a0bc6da73b6512d6c6021c9c3ed64d89d1b17b2c8797368e62c4119e10f11d93b53309dbb1858dd68ec2b005ebb0d6f577fdcec0fac6b5ac58402967a7c82fc8e68312f5e56cd543fa29a7c9b1f0f5d65e94693d1605aa34f1abbd31c9df63d81b2a13ebedf52bbc33eabe7b5c98c50d7acad5b3ef4ac466f6f236f8a816ed1b835750fce1b5bcd2552213354fcac85f74f76ee2d250ca9b29fe635ad50a6fd540358406cb1d865a44989e5902bf9691a80e7d6fa575336b4c1145626b2f6a19dc1d352d742d6adf3d47f7098b94136178925f92c2f2a9ff4cf54d5954ed69b2c87bd651863808353c1cce6daa1e0c40abb20c9ccfbd76c16172d5442a054b09f6bd4319229fc975d712e202ecabb5bc094d65734102dd7d6249b797c8cd5808dd01935b0163c5fe665cb52062ced3a686eea24fdda11638b2f06807751d65737894ef9f81cfda8d5e00c58e48e91a29ebd7f4ba5b486210eed8f29b009af85251fe39768f8/106/426x240_611520/index.m3u8
 #EXTINF:-1 tvg-id="h-bbc-top-gear-finlandes" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=BBC+Top+Gear" group-title="ESPORTES",BBC Top Gear | Finlandês
 https://amg00793-amg00793c49-rakuten-fi-5848.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="h-black-combat-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2326/lg/7a458a/LG-Logo-PNG-100x100_v2.png" group-title="ESPORTES",Black Combat | Coreano
+https://c8ced88e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEcta3JfQmxhY2tDb21iYXRfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="h-k-star-golf-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_172/lg_channels/img/channel_logo/default/channel_logo.png" group-title="ESPORTES",K-Star Golf | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=k-stargolf&channel_id=newid_172&mpf=6e32e01a-39af1962-b956200f&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=e92f6544-f6007470-e1a274de-8170eedc
+#EXTINF:-1 tvg-id="h-dd-sports-hindi" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png" group-title="ESPORTES",DD Sports | Hindi
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 ##### FILMES ############# FILMES ############# FILMES ############# FILMES ############# FILMES ############# FILMES ############# FILMES ############# FILMES ############# FILMES ######
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png" group-title="FILMES",HBO
 http://dnslm.online:80/k5p6eg/egmeyw/90101.m3u8
@@ -1026,6 +1034,8 @@ https://candlelightmedia-sparklemovies-1-gb.samsung.wurl.tv/playlist.m3u8
 https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="h-wild-west-tv-ingles" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Wild+West+TV" group-title="FILMES",Wild West TV | Inglês
 https://linear-799.frequency.stream/dist/xumo/799/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="h-kung-fu-action-ingles" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/KUNG-FU-ENG-DASH/logo/400x200.jpg" group-title="FILMES",Kung Fu Action | Inglês
+https://vglivessai.akamaized.net/ptnr-lg/title-Kung_Action-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d4897f48-decd-4f91-b38e-583606027b55/manifest.m3u8
 #EXTINF:-1 tvg-id="h-filmrise-binge-watch-frances" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=FilmRise+Binge+Watch" group-title="FILMES",FilmRise Binge Watch | Francês
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883021
 #EXTINF:-1 tvg-id="h-filmrise-degrassi-la-nouvelle-generation-frances" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=FilmRise+DeGrassi+la+nouvell" group-title="FILMES",FilmRise DeGrassi la nouvelle génération | Francês
@@ -1072,8 +1082,18 @@ https://b6c7c7d1020a4588982ca7c2625f85d1.mediatailor.us-east-1.amazonaws.com/v1/
 https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="h-the-movie-club-hindi" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN40000100Y_20260204T004058SQUARE.png" group-title="FILMES",The Movie Club | Hindi
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
+#EXTINF:-1 tvg-id="h-bollywood-masala-tv-hindi" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Bollywood+Masala+TV" group-title="FILMES",Bollywood Masala TV | Hindi
+https://vglivessai.akamaized.net/ptnr-lg/title-Bollywood_Masala-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f596316d-2890-43c9-b30d-eb7cc081a837/manifest.m3u8
 #EXTINF:-1 tvg-id="h-bhojpuri-cinema-bojpuri" tvg-logo="https://dtil.tmsimg.com/assets/s142713_ld_h15_aa.png?lock=720x540" group-title="FILMES",Bhojpuri Cinema | Bojpuri
 https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="h-new-kmovies-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_012/lg_channels/img/default/channel_logo/channel_logo.png" group-title="FILMES",New KMovies | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=newkmovies&channel_id=newid_012&mpf=39aa2dab-39af1962-c88857ff&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=b649dc44-4adb999b-6ceb498a-3dab0337
+#EXTINF:-1 tvg-id="h-tolly-tv-telugo" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/TOLLY-TV-TEL/logo/Tollytv-400x200.png" group-title="FILMES",Tolly TV | Télugo
+https://vglivessai.akamaized.net/ptnr-lg/title-TOLLY_TV-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1964e8fb-32c0-4d1e-bcc7-3d7ffaf75b21/manifest.m3u8
+#EXTINF:-1 tvg-id="h-thalaa-tv-tamil" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/THALAA-TV-TAM/logo/Thalaatv-400x200.png" group-title="FILMES",Thalaa TV | Tâmil
+https://vglivessai.akamaized.net/ptnr-lg/title-THALAA_TV-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/97b07f99-8cd9-47d2-b572-4779795c22c2/manifest.m3u8
+#EXTINF:-1 tvg-id="h-pitaara-punjabi" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/pitaara/logo/pitaara_400x200.png" group-title="FILMES",Pitaara | Punjabi
+https://vglivessai.akamaized.net/ptnr-lg/title-PitaaraTV_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/36a2c703-80b0-44c3-b615-c6d830f42d42/playlist.m3u8
 ###### SÉRIES #### SÉRIES ######### SÉRIES ######### SÉRIES ############# SÉRIES #### SÉRIES ######### SÉRIES ######### SÉRIES ############# SÉRIES #### SÉRIES ######### SÉRIES ######### SÉRIES #######
 #EXTINF:-1 tvg-id="TNTSERIES" tvg-name="TNT Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="SÉRIES",TNT Series
 http://dnslm.online:80/k5p6eg/egmeyw/90396.m3u8
@@ -1717,8 +1737,36 @@ https://worldofloveisland-rakuten.amagi.tv/playlist.m3u8
 https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 #EXTINF:-1 tvg-id="h-swastik-stories-hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swastik_Stories.png" group-title="SÉRIES",Swastik Stories | Hindi
 https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
+#EXTINF:-1 tvg-id="h-epic-tv-hindi" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-tv/logo/EPIC_TV.png" group-title="SÉRIES",Epic TV | Hindi
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bb11b81c-3aa5-4425-8b1c-65d76241f731/master.m3u8
 #EXTINF:-1 tvg-id="h-kanal-d-drama-albanes" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="SÉRIES",Kanal D Drama | Albanês
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tvn-reply-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2350/lg/c9c1c1/LG-Logo-PNG-100x100_v1.png" group-title="SÉRIES",tvN Reply | Coreano
+https://9b9efbfa.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEcta3JfTEdfS1JfUmVwbHlTZXJpZXNfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tvn-hospital-playlist-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2348/lg/bbe2a1/LG-Logo-PNG-100x100_v1.png" group-title="SÉRIES",tvN Hospital Playlist | Coreano
+https://ae7286fe.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEcta3JfTEdfS1JfSG9zcGl0YWxQbGF5bGlzdFNlcmllc19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tvn-three-meals-a-day-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2345/lg/c91edb/LG-Logo-PNG-100x100_v1.png" group-title="SÉRIES",tvN Three Meals a Day | Coreano
+https://339c86f9.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEcta3JfTEdfS1JfVGhyZWVNZWFsc2FEYXlfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tvn-house-on-wheels-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2340/lg/32db8d/LG-Logo-PNG-100x100_v1.png" group-title="SÉRIES",tvN House on Wheels | Coreano
+https://cea96363.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEcta3JfTEdfS1JfSG91c2VPbldoZWVsc19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tvn-genius-paik-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2339/lg/7c414a/LG-Logo-PNG-100x100_v1.png" group-title="SÉRIES",tvN Genius Paik | Coreano
+https://c54c5d33.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEcta3JfTEdfS1JfVGhlR2VuaXVzUGFpa19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tvn-fresh-off-the-sea-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2349/lg/c7282b/LG-Logo-PNG-100x100_v2.png" group-title="SÉRIES",tvN Fresh Off the Sea | Coreano
+https://bee3ba2b.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEcta3JfTEdfS1JfQ3JheW9uU2hpbi1jaGFuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="h-my-id-is-gangnam-beauty-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_208/lg_channels/img/channel_logo/default/channel_logo.png" group-title="SÉRIES",My ID is Gangnam Beauty | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=miidentificaci%C3%B3nesbellezadegangnam_sll&channel_id=newid_208&mpf=c3e0219a-39af1962-28fe7331&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=db17e212-c445a597-be4ef065-b3353f3b
+#EXTINF:-1 tvg-id="h-friendly-rivalry-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_209/lg_channels/img/channel_logo/default/channel_logo.png" group-title="SÉRIES",Friendly Rivalry | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=friendlyrivalry_p%26m213&channel_id=newid_209&mpf=b4e7110c-39af1962-53211a23&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=9c0414e9-6b0137d0-d15309b8-1c71ad7c
+#EXTINF:-1 tvg-id="h-i-am-solo-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_103/lg_channels/img/channel_logo/default/channel_logo.png" group-title="SÉRIES",I Am Solo | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=iamsolo&channel_id=newid_103&mpf=5674464b-39af1962-42ed3c9a&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=78e43a91-acb11f93-0b0c9d30-dbc1853f
+#EXTINF:-1 tvg-id="h-weekly-idol-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_038/lg_channels/img/channel_logo/default/channel_logo.png?ver=20230828160212" group-title="SÉRIES",Weekly Idol | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=weeklyidol&channel_id=newid_038&mpf=eb49a637-39af1962-896e8c13&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=3932fc6d-be0e1da8-57b7193b-c97e8704
+#EXTINF:-1 tvg-id="h-zee-kannada-canares" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/zeekannada/zeekannada400.png" group-title="SÉRIES",Zee Kannada | Canarês
+https://amg02481-amg02481c10-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02481-amg02481c10-amgplt0173/playlist.m3u8?coppa=0
+#EXTINF:-1 tvg-id="h-tarang-tv-oria" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/tarang-tv/logo/TarangTv_logo-400x200.png" group-title="SÉRIES",Tarang TV | Oriá
+https://ottlive-lg.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ffca131c-30f8-40d7-b606-d14177772be1/index.m3u8
+#EXTINF:-1 tvg-id="h-pitaara-comedy-punjabi" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/pitaara-comedy/logo/pitaara%20comedy_400x200.png" group-title="SÉRIES",Pitaara Comedy | Punjabi
+https://vglivessai.akamaized.net/ptnr-lg/title-Pitaara_Comedy_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5a5410c0-1b79-4adc-9243-0139b249798b/playlist.m3u8
 ######################### DOCUMENTÁRIOS ############## DOCUMENTÁRIOS ############## DOCUMENTÁRIOS ############## DOCUMENTÁRIOS ############## DOCUMENTÁRIOS ########
 #EXTINF:-1 tvg-id="DISCOVERYCHANNEL" tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/discovery-channel-de.png" group-title="DOCUMENTÁRIOS",Discovery Channel
 http://dnslm.online:80/k5p6eg/egmeyw/89913.m3u8
@@ -2056,6 +2104,14 @@ https://wonder-samsung-uk.amagi.tv/playlist.m3u8
 https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="h-xplore-ingles" tvg-logo="https://i.imgur.com/WaGRlFO.png" group-title="DOCUMENTÁRIOS",Xplore | Inglês
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00111-hearstmediaprod-xploreintlnl-samsungnl/playlist.m3u8
+#EXTINF:-1 tvg-id="h-china-travel-ingles" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/cgtn/Lglogos/CHINA%20TRAVEL%20(400_200).png" group-title="DOCUMENTÁRIOS",China Travel | Inglês
+https://amg01314-cgtn-amg01314c7-lg-sg-10867.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnchinatravel-lgsg/playlist.m3u8?coppa=0
+#EXTINF:-1 tvg-id="h-discovering-china-ingles" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/cgtn/Lglogos/DISCOVERING%20CHINA%20(400_200).png" group-title="DOCUMENTÁRIOS",Discovering China | Inglês
+https://amg01314-cgtn-amg01314c8-lg-uae-10948.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtndiscoveringchina-lguae/playlist.m3u8?coppa=0
+#EXTINF:-1 tvg-id="h-close-up-china-ingles" tvg-logo="https://i.imgur.com/Erol9gj.png" group-title="DOCUMENTÁRIOS",Close-Up China | Inglês
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
+#EXTINF:-1 tvg-id="h-docubay-ingles" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/docubay%20/logo/Docubay.png" group-title="DOCUMENTÁRIOS",DocuBay | Inglês
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b3496fe0-42c8-482e-ada1-7373a7b3675d/master.m3u8
 #EXTINF:-1 tvg-id="h-homicide-la-chaine-du-fait-divers-frances" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Homicide+la+cha%C3%AEne+du+fait+d" group-title="DOCUMENTÁRIOS",Homicide la chaîne du fait divers | Francês
 https://rakutenaa-fastmedia-homicide-rakuten-pw6g3.amagi.tv/playlist/rakutenAA-fastmedia-homicide-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="h-les-secrets-de-nos-regions-frances" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Les+Secrets+de+Nos+R%C3%A9gions" group-title="DOCUMENTÁRIOS",Les Secrets de Nos Régions | Francês
@@ -2096,6 +2152,16 @@ https://amg00353-lionsgatestudio-wickedtunase-samsungse-w4kcr.amagi.tv/playlist/
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-samsungse/playlist.m3u8
 #EXTINF:-1 tvg-id="h-pet-club-tv-cantones" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="DOCUMENTÁRIOS",Pet Club TV | Cantonês
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tvn-world-history-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2347/lg/fd9fe1/LG-Logo-PNG-100x100_v2.png" group-title="DOCUMENTÁRIOS",tvN World History | Coreano
+https://2543ee38.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEcta3JfTEdfS1JfU3RyZWV0RGFuY2VGaWdodGVyc1Nlcmllc19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="h-travelon-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2306/lg/18f4da/LG-Logo-PNG-100x100_v2.png" group-title="DOCUMENTÁRIOS",TravelON | Coreano
+https://65a8749c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctanBfVHJhdmVsT04tSW50ZXJuYXRpb25hbF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="h-history-tv18-hindi" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/aetn/lg/H-LOGO-BLACK400x200px.jpg" group-title="DOCUMENTÁRIOS",History TV18 | Hindi
+https://amg30820-amg30820c3-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30820-amg30820c3-amgplt0173/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-id="h-ebs-1-coreano" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=EBS+1" group-title="DOCUMENTÁRIOS",EBS 1 | Coreano
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="h-ebs-2-coreano" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=EBS+2" group-title="DOCUMENTÁRIOS",EBS 2 | Coreano
+https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
 ####################### ANIME & TOKUSATSU ##################### ANIME & TOKUSATSU ##################### ANIME & TOKUSATSU ##################### ANIME & TOKUSATSU ##################### ANIME & TOKUSATSU ##################### ANIME & TOKUSATSU #####################
 #EXTINF:-1 tvg-id="5f12136385bccc00070142ed" tvg-name="Anime" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1785430875394.png" group-title="ANIME & TOKUSATSU",Anime
 https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
@@ -2649,6 +2715,12 @@ https://d1eg24xrsfr6kv.cloudfront.net/tg/tg/tg.m3u8
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
 #EXTINF:-1 tvg-id="h-car-city-adventures-polones" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/bd356b80-79d9-46ff-9674-e69aaf10022f-width200-quality90.jpeg" group-title="INFANTIL",Car City Adventures | Polonês
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883095
+#EXTINF:-1 tvg-id="h-ebs-kids-coreano" tvg-logo="https://i.imgur.com/62oo8Bx.png" group-title="INFANTIL",EBS Kids | Coreano
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-id="h-epic-kids-hindi" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-kids/logo/400x200.jpg" group-title="INFANTIL",Epic Kids | Hindi
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/53d859e3-0ef3-47d4-ac80-01db467b7676/master.m3u8
+#EXTINF:-1 tvg-id="h-kiddo-mais-hindi" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/KIDDO-ENG-DASH/logo/Kiddo_400x200.png" group-title="INFANTIL",KidDo+ | Hindi
+https://vglivessai.akamaized.net/ptnr-lg/title-Kiddo_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a36c944f-2025-4d87-ba92-4b747530bc16/manifest.m3u8
 ###### MÚSICA #### MÚSICA ######### MÚSICA ######### MÚSICA ############# MÚSICA #### MÚSICA ######### MÚSICA ######### MÚSICA ############# MÚSICA #### MÚSICA ######### MÚSICA ######### MÚSICA #######
 #EXTINF:-1 tvg-id="BIS" tvg-name="BIS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/bis-br.png" group-title="MÚSICA",BIS
 http://dnslm.online:80/k5p6eg/egmeyw/89831.m3u8
@@ -2856,6 +2928,24 @@ https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8
 https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="h-yrf-music-hindi" tvg-logo="https://i.imgur.com/mxx05Z9.png" group-title="MÚSICA",YRF Music | Hindi
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="h-epic-music-hindi" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/epic-music/logo/400x200.jpg" group-title="MÚSICA",Epic Music | Hindi
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a7d66c7e-f175-46f4-aaa1-610102ac8d8e/master.m3u8
+#EXTINF:-1 tvg-id="h-k-music-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_194/lg_channels/img/channel_logo/default/channel_logo.png" group-title="MÚSICA",@K-Music | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=%40k-music&channel_id=newid_194&mpf=19d268a1-39af1962-c049c5dc&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=d4911c93-ccdaf0db-c88c44b3-6f980d58
+#EXTINF:-1 tvg-id="h-yg-tv-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_005/lg_channels/img/default/channel_logo/channel_logo.png" group-title="MÚSICA",YG TV | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=ygtv&channel_id=newid_005&mpf=bed58949-39af1962-732e3bf2&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=926b2286-58f1fa6d-42c61148-2f8160c1
+#EXTINF:-1 tvg-id="h-mubeat-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_004/lg_channels/img/default/channel_logo/channel_logo.png" group-title="MÚSICA",Mubeat | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=mubeat&channel_id=newid_004&mpf=c9d2b9df-39af1962-b06af353&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=d578d47d-f7b5682a-2ddbe895-80c5f286
+#EXTINF:-1 tvg-id="h-essential-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_246/lg_channels/img/channel_logo/default/channel_logo.png" group-title="MÚSICA",Essential | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=essential%3B&channel_id=newid_246&mpf=4034c999-39af1962-67074565&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=6fa28eda-fdf30b7e-9faae242-8a8391d2
+#EXTINF:-1 tvg-id="h-k-vibe-coreano" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/anai/lg/KVIBE_C_W_400.png" group-title="MÚSICA",K-Vibe | Coreano
+https://amg30822-amg30822c1-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg30822-amg30822c1-amgplt0026/playlist.m3u8?coppa=0
+#EXTINF:-1 tvg-id="h-9x-jhakaas-marata" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/9xMedia/9XJhakkas/9xjahakas400x200_logo.jpg" group-title="MÚSICA",9X Jhakaas | Marata
+https://mumt03.tangotv.in/Dsly5z3H9XJHAKAAS/index.m3u8
+#EXTINF:-1 tvg-id="h-9x-tashan-punjabi" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/9xMedia/9XTashan/9xtashan400x200_logo.jpg" group-title="MÚSICA",9X Tashan | Punjabi
+https://cdn.pishow.tv/ott/live/1613/master.m3u8
+#EXTINF:-1 tvg-id="h-saga-music-punjabi" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/SagaMusic/saga_music_logo_resized_black_400x200.png" group-title="MÚSICA",Saga Music | Punjabi
+https://amg00223-unisys-amg00223c5-lg-in-2048.playouts.now.amagi.tv/playlist/amg00223-sevencolorsbroadcastingprivatelimited-sagamusic-lgin/playlist.m3u8?coppa=0
 ############## NOTÍCIAS ############## NOTÍCIAS ############## NOTÍCIAS ############## NOTÍCIAS ############## NOTÍCIAS ############## NOTÍCIAS ############## NOTÍCIAS ############## NOTÍCIAS ##############
 #EXTINF:-1 tvg-id="GLOBONEWS" tvg-name="Globo News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Logotipo_da_GloboNews.png/120px-Logotipo_da_GloboNews.png" group-title="NOTÍCIAS",Globo News
 http://dnslm.online:80/k5p6eg/egmeyw/90039.m3u8
@@ -2999,6 +3089,20 @@ https://videoelephant-limited-valuetainment-1-us.ohlscdn.wurl.tv/playlist.m3u8
 https://dada973c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fV2VhdGhlck5hdGlvblRWX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="h-yahoo-finance-ingles" tvg-logo="https://i.imgur.com/43oHsHL.png" group-title="NOTÍCIAS",Yahoo! Finance | Inglês
 https://yahoo-plex.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="h-arirang-ingles" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/Arirang-images/Arirang_logo_400x200_wh.png" group-title="NOTÍCIAS",Arirang | Inglês
+https://amg02040-lguplus-amg02040c12-lg-br-10254.playouts.now.amagi.tv/playlist/amg02040-lguplus-arirang-lgbr/playlist.m3u8
+#EXTINF:-1 tvg-id="h-nhk-world-japan-ingles" tvg-logo="https://i.imgur.com/P30Ty2d.png" group-title="NOTÍCIAS",NHK World-Japan | Inglês
+https://cdn.pishow.tv/ott/live/455/master.m3u8
+#EXTINF:-1 tvg-id="h-cgtn-global-biz-ingles" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/cgtn/Lglogos/GLOBAL%20BIZ%20(400_200).png" group-title="NOTÍCIAS",CGTN Global Biz | Inglês
+https://amg01314-cgtn-amg01314c6-lg-sg-10869.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01314-cgtn-cgtnglobalbiz-lgsg/playlist.m3u8?coppa=0
+#EXTINF:-1 tvg-id="h-cna-international-ingles" tvg-logo="https://i.imgur.com/awIDugE.png" group-title="NOTÍCIAS",CNA International | Inglês
+https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
+#EXTINF:-1 tvg-id="h-ndtv-ingles" tvg-logo="https://d2cv8l6xnxpisu.cloudfront.net/NDTV_INDIA.png" group-title="NOTÍCIAS",NDTV | Inglês
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01605-ndtvconvergence-ndtv24x7-lgin/playlist.m3u8?coppa=0
+#EXTINF:-1 tvg-id="h-dd-india-ingles" tvg-logo="https://dtil.tmsimg.com/assets/s158251_ld_h15_aa.png?lock=720x540" group-title="NOTÍCIAS",DD India | Inglês
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8
+#EXTINF:-1 tvg-id="h-india-today-ingles" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/IndiaToday/ITTV-400x200.png" group-title="NOTÍCIAS",India Today | Inglês
+https://amg00644-amg00644c1-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00644-amg00644c1-amgplt0643/playlist.m3u8?ads.coppa=0
 #EXTINF:-1 tvg-id="h-euronews-frances" tvg-logo="https://i.imgur.com/5A0Wnrv.png" group-title="NOTÍCIAS",Euronews | Francês
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="h-cgtn-frances" tvg-logo="https://i.imgur.com/BwhledK.png" group-title="NOTÍCIAS",CGTN | Francês
@@ -3021,22 +3125,64 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8
 #EXTINF:-1 tvg-id="h-weatherspy-hindi" tvg-logo="https://i.imgur.com/KIEKOt1.png" group-title="NOTÍCIAS",Weatherspy | Hindi
 https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="h-ndtv-india-hindi" tvg-logo="https://d2cv8l6xnxpisu.cloudfront.net/NDTV_INDIA.png" group-title="NOTÍCIAS",NDTV India | Hindi
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01605-ndtvconvergence-ndtvindia-lgin/playlist.m3u8?coppa=0
+#EXTINF:-1 tvg-id="h-india-tv-news-hindi" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/IndiaTV/ITVLIVE/ITVlogo200x400.png" group-title="NOTÍCIAS",India TV News | Hindi
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01550-indiatv-indiatvlive-lg-lgin/playlist.m3u8?coppa=0
+#EXTINF:-1 tvg-id="h-republic-bharat-hindi" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/republic/Rbharat/rbharatLogo400.png" group-title="NOTÍCIAS",Republic Bharat | Hindi
+https://amg01218-amg01218c2-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c2-amgplt0173/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-id="h-news24-hindi" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/news24/logo/News24_Main_400x200.png" group-title="NOTÍCIAS",News24 | Hindi
+https://vglivessai.akamaized.net/ptnr-lg/title-News_24/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/206bea0c-f649-4ae6-9eeb-e6f782d4c0da/index.m3u8
+#EXTINF:-1 tvg-id="h-times-now-navbharat-hindi" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/timesgroup/timesnow_400x200.png" group-title="NOTÍCIAS",Times Now Navbharat | Hindi
+https://amg00790-amg00790c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg00790-amg00790c1-amgplt0173/playlist.m3u8?coppa=0&network_name=Times%20Global%20Broadcasting%20Co.%20Ltd.
+#EXTINF:-1 tvg-id="h-dd-news-hindi" tvg-logo="https://dtil.tmsimg.com/assets/s158254_ld_h15_aa.png?lock=720x540" group-title="NOTÍCIAS",DD News | Hindi
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
 #EXTINF:-1 tvg-id="h-tv9-telugu-telugo" tvg-logo="https://dtil.tmsimg.com/assets/s144031_ld_h15_aa.png?lock=720x540" group-title="NOTÍCIAS",TV9 Telugu | Télugo
 https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
+#EXTINF:-1 tvg-id="h-sakshi-tv-telugo" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/sakshi-tv/logo/Sakshi-tv-Logo_400x200.png" group-title="NOTÍCIAS",Sakshi TV | Télugo
+https://vglivessai.akamaized.net/ptnr-lg/title-Sakshi_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/54b361ab-0178-4d04-9f44-27005870baa1/index.m3u8
+#EXTINF:-1 tvg-id="h-zee-telugu-news-telugo" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/zeetelugu/zeetelugu400.png" group-title="NOTÍCIAS",Zee Telugu News | Télugo
+https://amg02481-amg02481c9-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02481-amg02481c9-amgplt0173/playlist.m3u8?coppa=0
 #EXTINF:-1 tvg-id="h-news18-bangla-bengali" tvg-logo="https://dtil.tmsimg.com/assets/s143607_ld_h15_aa.png?lock=720x540" group-title="NOTÍCIAS",News18 Bangla | Bengali
 https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv9-bangla-bengali" tvg-logo="https://dtil.tmsimg.com/assets/s144026_ld_h15_aa.png?lock=720x540" group-title="NOTÍCIAS",TV9 Bangla | Bengali
 https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8
+#EXTINF:-1 tvg-id="h-republic-bangla-bengali" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/republic/Rbangla/rbangla400.png" group-title="NOTÍCIAS",Republic Bangla | Bengali
+https://amg01218-amg01218c5-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c5-amgplt0173/playlist.m3u8?ads.coppa=0
+#EXTINF:-1 tvg-id="h-kolkata-tv-bengali" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/kolkata-tv/logo/Kolkata_TV_400X200_12th_December_2025.png" group-title="NOTÍCIAS",Kolkata TV | Bengali
+https://vglivessai.akamaized.net/ptnr-lg/title-Kolkatatv_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5da1db54-b517-432b-b0ee-605dadcda939/index.m3u8
 #EXTINF:-1 tvg-id="h-tv9-gujarati-guzerate" tvg-logo="https://dtil.tmsimg.com/assets/s144028_ld_h15_aa.png?lock=720x540" group-title="NOTÍCIAS",TV9 Gujarati | Guzerate
 https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8
 #EXTINF:-1 tvg-id="h-tv9-kannada-canares" tvg-logo="https://dtil.tmsimg.com/assets/s144029_ld_h15_aa.png?lock=720x540" group-title="NOTÍCIAS",TV9 Kannada | Canarês
 https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8
+#EXTINF:-1 tvg-id="h-republic-kannada-canares" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/republic/rkannada/lg/rkanlogo400.png" group-title="NOTÍCIAS",Republic Kannada | Canarês
+https://amg01218-amg01218c4-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c4-amgplt0173/playlist.m3u8?ads.coppa=0
 #EXTINF:-1 tvg-id="h-tv9-marathi-marata" tvg-logo="https://dtil.tmsimg.com/assets/s144030_ld_h15_aa.png?lock=720x540" group-title="NOTÍCIAS",TV9 Marathi | Marata
 https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8
 #EXTINF:-1 tvg-id="h-rtvi-us-russo" tvg-logo="https://www.einpresswire.com/image/large/960869/logo-rtvi-us.png#676x536" group-title="NOTÍCIAS",RTVi US | Russo
 https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="h-asianet-news-malaiala" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" group-title="NOTÍCIAS",Asianet News | Malaiala
 https://asianet-samsung.vgcdn.net/ptnr-monitoring/vglive-sk-906908/playlist.m3u8
+#EXTINF:-1 tvg-id="h-news-malayalam-malaiala" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/news-malayalam/logo/News_Malayalam_400x200.png" group-title="NOTÍCIAS",News Malayalam | Malaiala
+https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8
+#EXTINF:-1 tvg-id="h-ytn-coreano" tvg-logo="https://d3s2p39m306u7r.cloudfront.net/YTN/Logo-400x200.png" group-title="NOTÍCIAS",YTN | Coreano
+https://amg01614-amg01614c1-amgplt0026.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01614-amg01614c1-amgplt0026/playlist.m3u8?coppa=0
+#EXTINF:-1 tvg-id="h-yonhap-news-tv-coreano" tvg-logo="https://gslb-fastcdn.uplus.co.kr//Yonhapnestv_channellogo_720x200px.png" group-title="NOTÍCIAS",Yonhap News TV | Coreano
+https://d3fo9u3i2piet3.cloudfront.net/yna.stream/tsmux.noll_master.m3u8
+#EXTINF:-1 tvg-id="h-yonhap-economy-tv-coreano" tvg-logo="https://gslb-fastcdn.uplus.co.kr//연합뉴스경제TV_250704.png" group-title="NOTÍCIAS",Yonhap Economy TV | Coreano
+https://d3fo9u3i2piet3.cloudfront.net/ynae.stream/tsmux.noll_master.m3u8
+#EXTINF:-1 tvg-id="h-maeil-business-tv-coreano" tvg-logo="https://gslb-fastcdn.uplus.co.kr//매일경제TV_logo.png" group-title="NOTÍCIAS",Maeil Business TV | Coreano
+https://d3fo9u3i2piet3.cloudfront.net/mbnmoney.stream/tsmux.noll_master.m3u8
+#EXTINF:-1 tvg-id="h-korea-economic-tv-coreano" tvg-logo="https://gslb-fastcdn.uplus.co.kr//한국경제TV_다크블루_800x200.png" group-title="NOTÍCIAS",Korea Economic TV | Coreano
+https://d3fo9u3i2piet3.cloudfront.net/wowtv.stream/tsmux.noll_master.m3u8
+#EXTINF:-1 tvg-id="h-mtn-coreano" tvg-logo="https://gslb-fastcdn.uplus.co.kr//MTN머니투데이방송_250704.png" group-title="NOTÍCIAS",MTN | Coreano
+https://d3fo9u3i2piet3.cloudfront.net/moneytoday.stream/tsmux.noll_master-v1-v2-v3-a1.m3u8
+#EXTINF:-1 tvg-id="h-weathernews-japones" tvg-logo="https://i.imgur.com/A8uRSTS.png" group-title="NOTÍCIAS",Weathernews | Japonês
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1 tvg-id="h-news-tamil-24x7-tamil" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/news-tamil-24x7/logo/News_Tamil_logo_400x200.png" group-title="NOTÍCIAS",News Tamil 24x7 | Tâmil
+https://vglivessai.akamaized.net/ptnr-lg/title-NewsTamil_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6b4230cd-0a95-4f83-bf79-4dd2eb13bd41/index.m3u8
+#EXTINF:-1 tvg-id="h-odisha-tv-oria" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/Images/otv/otv_logo_400_200.png" group-title="NOTÍCIAS",Odisha TV | Oriá
+https://amg01113-amg01113c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01113-amg01113c1-amgplt0173/playlist.m3u8?coppa=0
 #### RELIGIOSO ######## RELIGIOSO ######## RELIGIOSO ######## RELIGIOSO ######## RELIGIOSO ######## RELIGIOSO ######## RELIGIOSO ######## RELIGIOSO ####
 #EXTINF:-1 tvg-id="TVCANONOVA" tvg-logo="https://i.imgur.com/wacTreN.png" group-title="RELIGIOSO",Canção Nova
 http://dnslm.online:80/k5p6eg/egmeyw/89861.m3u8
@@ -3172,6 +3318,10 @@ https://linear-1066.frequency.stream/dist/stirr/1066/hls/master/playlist.m3u8
 https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="h-stingray-christian-hits-ingles" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Stingray+Christian+Hits" group-title="RELIGIOSO",Stingray Christian Hits | Inglês
 https://lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="h-divya-hindi" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/divya/logo/divya_logo_400x200.png" group-title="RELIGIOSO",Divya | Hindi
+https://vglivessai.akamaized.net/ptnr-lg/title-Divya_TV_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ed18b2e1-80b8-4f13-a763-bc28a0674e30/playlist.m3u8
+#EXTINF:-1 tvg-id="h-divya-bhajan-hindi" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/divya-bhajan/logo/divya%20bhajan_logo_400x200.png" group-title="RELIGIOSO",Divya Bhajan | Hindi
+https://vglivessai.akamaized.net/ptnr-lg/title-Divya_Bhajan_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6ab55dbd-de45-4239-80ea-8eacc13066b6/playlist.m3u8
 ############################### VARIEDADES ############################### VARIEDADES ############################### VARIEDADES ############################### VARIEDADES ############################### VARIEDADES ############################### VARIEDADES ############################### VARIEDADES ###############################
 #EXTINF:-1 tvg-id="h-tv-diario-do-sertao-pb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/1f8e5cceb21e.png" group-title="VARIEDADES",TV Diário do Sertão - PB
 https://5ffab78b24f94.streamlock.net/pdsertaotv/pdsertaotv/playlist.m3u8
@@ -3709,6 +3859,26 @@ https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
 https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tvb-vietnam-vietnamita" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/TVB%20Vietnam.jpeg" group-title="VARIEDADES",TVB Vietnam | Vietnamita
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
+#EXTINF:-1 tvg-id="h-we-play-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_041/lg_channels/img/channel_logo/default/channel_logo.png" group-title="VARIEDADES",We Play | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=weplay&channel_id=newid_041&mpf=ddd48854-39af1962-ca5eccd4&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=fdf51ea3-9eccf7b4-731432bf-e9bc6d18
+#EXTINF:-1 tvg-id="h-trendon-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2307/lg/d52c5f/LG-Logo-PNG-100x100_v2.png" group-title="VARIEDADES",TrendON | Coreano
+https://b6b3d26d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctanBfVHJlbmRPTi1JbnRlcm5hdGlvbmFsX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="h-foodon-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2305/lg/f341ce/LG-Logo-PNG-100x100_v2.png" group-title="VARIEDADES",FoodON | Coreano
+https://daaf9c55.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctanBfRm9vZE9OLUludGVybmF0aW9uYWxfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="h-gameon-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2294/lg/d09a89/LG-Logo-PNG-100x100_v3.png" group-title="VARIEDADES",GameON | Coreano
+https://b4f48d89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEcta3JfR2FtZU9OS29yZWFfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="h-a-play-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2302/lg/6dfd99/LG-Logo-PNG-100x100_v2.png" group-title="VARIEDADES",A-Play | Coreano
+https://dafadd7a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEcta3JfQS1QTEFZS29yZWFfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="h-channel-fullmoon-coreano" tvg-logo="http://img.platform.wurl.dev/channel/2343/lg/67bb73/LG-Logo-PNG-100x100_v3.png" group-title="VARIEDADES",Channel Fullmoon | Coreano
+https://25ffcb64.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEcta3JfTEdfS1JfVGhlVmlsbGFnZUJhcmJlcl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="h-new-kfood-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_002/lg_channels/img/channel_logo/default/channel_logo.png" group-title="VARIEDADES",New KFood | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=newkfood&channel_id=newid_002&mpf=20b11cea-39af1962-8b4098cd&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=9c61e426-a2cc093a-94e6fa1a-d5bc9396
+#EXTINF:-1 tvg-id="h-k-asmr-coreano" tvg-logo="http://accio.its-newid.net/channel/newid_263/lg_channels/img/channel_logo/default/channel_logo.png" group-title="VARIEDADES",K-ASMR | Coreano
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=k-asmr&channel_id=newid_263&mpf=02685f94-39af1962-769d1442&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=bbdfd548-8968fde5-bcdb9bcb-fe186749
+#EXTINF:-1 tvg-id="h-dd-national-hindi" tvg-logo="https://dtil.tmsimg.com/assets/s158252_ld_h9_aa.png?lock=720x540" group-title="VARIEDADES",DD National | Hindi
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8
+#EXTINF:-1 tvg-id="h-punjabi-shorts-punjabi" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/punjabi-shorts/logo/Punjabi%20Short_400x200.png" group-title="VARIEDADES",Punjabi Shorts | Punjabi
+https://ottlive-lg.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5ab777f-e69b-4f60-a8a5-6883ed33dd3e/index.m3u8
 ################### RÁDIO #######################
 #EXTINF:-1 tvg-id="h-jequie-89-7-fm-jequie-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/dead16317124.png" group-title="RÁDIO",Jequié 89.7 FM | Jequié - BA
 https://jequiefm.streams.com.br/stream?1705506586806
