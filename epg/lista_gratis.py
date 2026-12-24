@@ -12,7 +12,7 @@ for a, b in zip(linhas, linhas[1:]):
     if not a.startswith("#EXTINF") or not b.startswith("http"):
         continue
     nome = a.split('",')[-1].strip()
-    if 'group-title="EVENTOS"' in a or 'group-title="ADULTO"' in a or PAINEL.search(b) or FORA.match(nome):
+    if 'group-title="EVENTOS"' in a or 'group-title="ADULTO"' in a or PAINEL.search(b) or FORA.match(nome.upper()):
         continue
     saida += [a, b.strip()]
     n += 1
