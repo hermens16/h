@@ -94,6 +94,7 @@ REDE MASSA - PR=M:RedeMassa.br@SD R:SBTRJ
 TV JORNAL - PE=M:TVJornalCaruaru.br@SD M:br#tv-jornal-hd R:SBTRJ
 TV JANGADEIRO - CE=M:TVJangadeiro.br@SD R:SBTRJ
 TV DIFUSORA SÃO LUÍS - MA=M:TVDifusoraSaoLuis.br@SD R:SBTRJ
+TV DIFUSORA SÃO LUÍS 2 - MA=M:TVDifusoraSaoLuis.br@SD R:SBTRJ
 BAND=M:BandSaoPaulo.br@SD R:BANDSP R:BANDRJ
 BAND - SP=M:BandSaoPaulo.br@SD R:BANDSP R:BANDRJ
 BAND CAMPINAS - SP=M:br#band-campinas M:br#band-campinas-hd M:BandSaoPaulo.br@SD R:BANDRJ
