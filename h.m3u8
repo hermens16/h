@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/hermens16/h/epg/guia.xml.gz" x-tvg-url="https://raw.githubusercontent.com/hermens16/h/epg/guia.xml.gz"
-#EXTINF:-1 tvg-id="Jogos.do.dia" tvg-name="Jogos do Dia" tvg-logo="http://stolm.live/lives/WEBPLAYER/PLAY-LOGO.png" group-title="EVENTOS",Jogos do Dia
+#EXTINF:-1 tvg-id="Jogos.do.dia" tvg-name="JOGOS DO DIA" tvg-logo="http://stolm.live/lives/WEBPLAYER/PLAY-LOGO.png" group-title="EVENTOS",Jogos do Dia
 http://69.67.151.137:80/k5p6eg/egmeyw/89806.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[09:55] Al-Khaleej x Al-Ittihad" tvg-logo="http://stolm.live/lives/WEBPLAYER/bola.png" group-title="EVENTOS",[09:55] Al-Khaleej x Al-Ittihad
 http://69.67.151.137:80/k5p6eg/egmeyw/506922.m3u8
