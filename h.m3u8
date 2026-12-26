@@ -140,10 +140,6 @@ https://video01.logicahost.com.br/canal09/canal09/playlist.m3u8
 https://live.cdn.upx.com/723b/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="h-entorno-sul-tv-df" tvg-name="Entorno Sul TV - DF" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/entorno-sul-tv-df.png" group-title="TV ABERTA",Entorno Sul TV - DF
 https://video01.brascast.com/manoel2072/manoel2072/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tv-mais-news-mt" tvg-name="TV Mais News - MT" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-mais-news-mt.png" group-title="TV ABERTA",TV Mais News - MT
-https://video05.logicahost.com.br/tvmais01/tvmais01/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tvc-concordia-ms" tvg-name="TVC Concórdia - MS" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tvc-concordia-ms.png" group-title="TV ABERTA",TVC Concórdia - MS
-https://rdcbn.brasilstream.com.br/hls/rdcbn/index.m3u8
 #EXTINF:-1 tvg-id="h-guia-tv-pb" tvg-name="Guia TV - PB" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/guia-tv-pb.png" group-title="TV ABERTA",Guia TV - PB
 https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-ufg-go" tvg-name="TV UFG - GO" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-ufg-go.png" group-title="TV ABERTA",TV UFG - GO
@@ -408,6 +404,10 @@ https://tbc.zoeweb.tv/tbc/tbc/master.m3u8
 https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
 #EXTINF:-1 tvg-id="h-cultura-do-para-pa" tvg-logo="https://i.imgur.com/vfYMS0k.png" group-title="TV ABERTA",Cultura do Pará - PA
 http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-tv-mais-news-mt" tvg-name="TV Mais News - MT" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-mais-news-mt.png" group-title="TV ABERTA",TV Mais News - MT
+https://video05.logicahost.com.br/tvmais01/tvmais01/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tvc-concordia-ms" tvg-name="TVC Concórdia - MS" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tvc-concordia-ms.png" group-title="TV ABERTA",TVC Concórdia - MS
+https://rdcbn.brasilstream.com.br/hls/rdcbn/index.m3u8
 #EXTINF:-1 tvg-id="h-tv-beltrao-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/f6824d16603b.png" group-title="TV ABERTA",TV Beltrão - PR
 https://video04.logicahost.com.br/tvbeltrao/tvbeltrao/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-brasil-tve-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/03867f020263.png" group-title="TV ABERTA",TV Brasil | TVE - RS
