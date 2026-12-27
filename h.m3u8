@@ -136,18 +136,6 @@ https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/chunklist.m3u8
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-id="h-nossa-tv-rn" tvg-name="Nossa TV - RN" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/nossa-tv-rn.png" group-title="TV ABERTA",Nossa TV - RN
 https://video01.logicahost.com.br/canal09/canal09/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tv-plan-mg" tvg-name="TV Plan - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-plan-mg.png" group-title="TV ABERTA",TV Plan - MG
-https://live.cdn.upx.com/723b/myStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="h-entorno-sul-tv-df" tvg-name="Entorno Sul TV - DF" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/entorno-sul-tv-df.png" group-title="TV ABERTA",Entorno Sul TV - DF
-https://video01.brascast.com/manoel2072/manoel2072/playlist.m3u8
-#EXTINF:-1 tvg-id="h-guia-tv-pb" tvg-name="Guia TV - PB" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/guia-tv-pb.png" group-title="TV ABERTA",Guia TV - PB
-https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tv-ufg-go" tvg-name="TV UFG - GO" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-ufg-go.png" group-title="TV ABERTA",TV UFG - GO
-https://cdn.eduplay.rnp.br/route/X8wcRCMLWWXqZLdfFIsTyw'aHR0cHM6Ly9tZWRpYS5lZHVwbGF5LnJucC5ici9saXZlL2MwUy1Dc0t6SDJQcFd2QnpqNUJfVlEnJycnJycnMScvQ0dMZHpUaDN2WWNnL2luZGV4Lm0zdTg''30'0'0'1/CGLdzTh3vYcg/index.m3u8
-#EXTINF:-1 tvg-id="h-tv-serra-do-mar-sp" tvg-name="TV Serra do Mar - SP" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-serra-do-mar-sp.png" group-title="TV ABERTA",TV Serra do Mar - SP
-https://live.cdn.upx.com/7550/myStream.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="h-foz-tv-pr" tvg-name="Foz TV - PR" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/foz-tv-pr.png" group-title="TV ABERTA",Foz TV - PR
-https://5cf4a2c2512a2.streamlock.net/8028/8028/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-bahia-ba" tvg-name="TV Bahia - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/aa515bdb3f52.png" group-title="TV ABERTA",TV Bahia - BA
 http://dnslm.online:80/k5p6eg/egmeyw/90064.m3u8
 #EXTINF:-1 tvg-id="GLOBORJ" tvg-name="TV Oeste - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/6c73036f3ca2.png" group-title="TV ABERTA",TV Oeste - BA
@@ -410,6 +398,18 @@ https://video05.logicahost.com.br/tvmais01/tvmais01/playlist.m3u8
 https://rdcbn.brasilstream.com.br/hls/rdcbn/index.m3u8
 #EXTINF:-1 tvg-id="h-tv-beltrao-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/f6824d16603b.png" group-title="TV ABERTA",TV Beltrão - PR
 https://video04.logicahost.com.br/tvbeltrao/tvbeltrao/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tv-plan-mg" tvg-name="TV Plan - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-plan-mg.png" group-title="TV ABERTA",TV Plan - MG
+https://live.cdn.upx.com/723b/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="h-entorno-sul-tv-df" tvg-name="Entorno Sul TV - DF" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/entorno-sul-tv-df.png" group-title="TV ABERTA",Entorno Sul TV - DF
+https://video01.brascast.com/manoel2072/manoel2072/playlist.m3u8
+#EXTINF:-1 tvg-id="h-guia-tv-pb" tvg-name="Guia TV - PB" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/guia-tv-pb.png" group-title="TV ABERTA",Guia TV - PB
+https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tv-ufg-go" tvg-name="TV UFG - GO" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-ufg-go.png" group-title="TV ABERTA",TV UFG - GO
+https://cdn.eduplay.rnp.br/route/X8wcRCMLWWXqZLdfFIsTyw'aHR0cHM6Ly9tZWRpYS5lZHVwbGF5LnJucC5ici9saXZlL2MwUy1Dc0t6SDJQcFd2QnpqNUJfVlEnJycnJycnMScvQ0dMZHpUaDN2WWNnL2luZGV4Lm0zdTg''30'0'0'1/CGLdzTh3vYcg/index.m3u8
+#EXTINF:-1 tvg-id="h-tv-serra-do-mar-sp" tvg-name="TV Serra do Mar - SP" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-serra-do-mar-sp.png" group-title="TV ABERTA",TV Serra do Mar - SP
+https://live.cdn.upx.com/7550/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="h-foz-tv-pr" tvg-name="Foz TV - PR" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/foz-tv-pr.png" group-title="TV ABERTA",Foz TV - PR
+https://5cf4a2c2512a2.streamlock.net/8028/8028/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-brasil-tve-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/03867f020263.png" group-title="TV ABERTA",TV Brasil | TVE - RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tve-rs" tvg-name="TVE - RS" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/c54b4909a593.png" group-title="TV ABERTA",TVE - RS
@@ -424,8 +424,6 @@ https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-gazeta-norte-de-minas-mg" tvg-name="TV Gazeta Norte de Minas - MG" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1c4eda05073e29a566c79bfb71883acf.webp" group-title="TV ABERTA",TV Gazeta Norte de Minas - MG
 https://6836041ea1117.streamlock.net/tvgazeta/tvgazeta/playlist.m3u8
-#EXTINF:-1 tvg-id="62e010e6cd663f0007e57dc8" tvg-name="TV Cultura" tvg-logo="https://images.pluto.tv/channels/62e010e6cd663f0007e57dc8/colorLogoPNG.png" group-title="TV ABERTA",TV Cultura
-https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8
 #EXTINF:-1 tvg-id="h-diya-tv-eua" tvg-name="Diya TV - EUA" tvg-logo="https://i.imgur.com/1fC7tqH.png" group-title="TV ABERTA",Diya TV - EUA
 https://stream.diyatvinc.com/diya.m3u8
 #EXTINF:-1 tvg-id="h-ntd-tv-canada-eua" tvg-name="NTD TV Canada - EUA" tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="TV ABERTA",NTD TV Canada - EUA
