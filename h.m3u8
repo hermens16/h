@@ -68,9 +68,7 @@ http://dnslm.online:80/k5p6eg/egmeyw/95649.m3u8
 http://dnslm.online:80/k5p6eg/egmeyw/95470.m3u8
 #EXTINF:-1 tvg-id="CULTURA" tvg-name="Cultura" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/ab6a540d7d98.png" group-title="TV ABERTA",Cultura
 http://dnslm.online:80/k5p6eg/egmeyw/89900.m3u8
-#EXTINF:-1 tvg-id="TVBRASIL" tvg-name="TV Brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/9b898a1805b2.png" group-title="TV ABERTA",TV Brasil
-http://dnslm.online:80/k5p6eg/egmeyw/90409.m3u8
-#EXTINF:-1 tvg-id="TVBRASIL" tvg-name="TV Brasil 2" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/9b898a1805b2.png" group-title="TV ABERTA",TV Brasil 2
+#EXTINF:-1 tvg-id="TVBRASIL" tvg-name="TV Brasil 2" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/9b898a1805b2.png" group-title="TV ABERTA",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="h-tv-brasil-internacional" tvg-name="TV Brasil Internacional" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-brasil-internacional.png" group-title="TV ABERTA",TV Brasil Internacional
 https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
