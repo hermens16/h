@@ -422,14 +422,6 @@ https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-gazeta-norte-de-minas-mg" tvg-name="TV Gazeta Norte de Minas - MG" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/1c4eda05073e29a566c79bfb71883acf.webp" group-title="TV ABERTA",TV Gazeta Norte de Minas - MG
 https://6836041ea1117.streamlock.net/tvgazeta/tvgazeta/playlist.m3u8
-#EXTINF:-1 tvg-id="h-rtp1-portugal" tvg-name="RTP1 - Portugal" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp1_2026.png" group-title="TV ABERTA",RTP1 - Portugal
-https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h-porto-canal-portugal" tvg-name="Porto Canal - Portugal" tvg-logo="https://i.imgur.com/DwziwMY.png" group-title="TV ABERTA",Porto Canal - Portugal
-https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h-rtp-mundo-portugal" tvg-name="RTP Mundo - Portugal" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/06aee210c158.png" group-title="TV ABERTA",RTP Mundo - Portugal
-https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h-rtp-africa-portugal" tvg-name="RTP África - Portugal" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpafrica_2026.png" group-title="TV ABERTA",RTP África - Portugal
-https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tvm-mocambique" tvg-name="TVM - Moçambique" tvg-logo="https://i.imgur.com/Vqv7R3Y.png" group-title="TV ABERTA",TVM - Moçambique
 https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tvm-internacional-mocambique" tvg-name="TVM Internacional - Moçambique" tvg-logo="https://i.imgur.com/fRV6p50.png" group-title="TV ABERTA",TVM Internacional - Moçambique
@@ -630,22 +622,6 @@ https://video01.logicahost.com.br/rsnewswebtv/rsnewswebtv/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="h-motorvision-2" tvg-logo="https://i.imgur.com/gDWDdVY.png" group-title="ESPORTES",Motorvision 2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2182
-#EXTINF:-1 tvg-id="h-sport-tv-portugal" tvg-name="Sport TV - Portugal" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/ae9f22471551.png" group-title="ESPORTES",Sport TV - Portugal
-http://dnslm.online:80/k5p6eg/egmeyw/303945.m3u8
-#EXTINF:-1 tvg-id="h-sport-tv-mais-portugal" tvg-name="Sport TV + - Portugal" tvg-logo="https://i.imgur.com/R5FZEW6.png" group-title="ESPORTES",Sport TV + - Portugal
-http://dnslm.online:80/k5p6eg/egmeyw/303891.m3u8
-#EXTINF:-1 tvg-id="h-sport-tv-1-portugal" tvg-name="Sport TV 1 - Portugal" tvg-logo="https://i.imgur.com/YWic36u.png" group-title="ESPORTES",Sport TV 1 - Portugal
-http://dnslm.online:80/k5p6eg/egmeyw/101058.m3u8
-#EXTINF:-1 tvg-id="h-sport-tv-2-portugal" tvg-name="Sport TV 2 - Portugal" tvg-logo="https://i.imgur.com/0jSR6yG.png" group-title="ESPORTES",Sport TV 2 - Portugal
-http://dnslm.online:80/k5p6eg/egmeyw/303890.m3u8
-#EXTINF:-1 tvg-id="h-sport-tv-3-portugal" tvg-name="Sport TV 3 - Portugal" tvg-logo="https://i.imgur.com/6Dw3GUx.png" group-title="ESPORTES",Sport TV 3 - Portugal
-http://dnslm.online:80/k5p6eg/egmeyw/303889.m3u8
-#EXTINF:-1 tvg-id="h-sport-tv-4-portugal" tvg-name="Sport TV 4 - Portugal" tvg-logo="https://i.imgur.com/mJlbVfW.png" group-title="ESPORTES",Sport TV 4 - Portugal
-http://dnslm.online:80/k5p6eg/egmeyw/303888.m3u8
-#EXTINF:-1 tvg-id="h-sport-tv-5-portugal" tvg-name="Sport TV 5 - Portugal" tvg-logo="https://i.imgur.com/4w4vuad.png" group-title="ESPORTES",Sport TV 5 - Portugal
-http://dnslm.online:80/k5p6eg/egmeyw/303944.m3u8
-#EXTINF:-1 tvg-id="h-sport-tv-6-portugal" tvg-name="Sport TV 6 - Portugal" tvg-logo="https://i.imgur.com/qmlQkyI.png" group-title="ESPORTES",Sport TV 6 - Portugal
-http://dnslm.online:80/k5p6eg/egmeyw/303887.m3u8
 #EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/8591014aa1da.png" group-title="FILMES",HBO
 http://dnslm.online:80/k5p6eg/egmeyw/90101.m3u8
 #EXTINF:-1 tvg-id="HBO2" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/8b4f280c382f.png" group-title="FILMES",HBO 2
@@ -1174,10 +1150,6 @@ https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=wheresta
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=romcomk-drama&channel_id=newid_232&mpf=08189b47-39af1962-fa97da43&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=7e44fa59-d887b105-7d1f1344-aff72ba9
 #EXTINF:-1 tvg-id="h-filmrise-series-gratuitas" tvg-logo="https://image.xumo.com/v1/channels/channel/99992531/400x200.png?type=white_cropped" group-title="SÉRIES",FilmRise Séries Gratuitas
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992531
-#EXTINF:-1 tvg-id="h-tvi-reality-portugal" tvg-logo="https://i.imgur.com/zLSRXLH.png" group-title="SÉRIES",TVI Reality - Portugal
-https://video-auth5.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tvi-ficcao-portugal" tvg-logo="https://i.imgur.com/crseFhh.png" group-title="SÉRIES",TVI Ficção - Portugal
-https://video-auth2.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/playlist.m3u8
 #EXTINF:-1 tvg-id="DISCOVERYCHANNEL" tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/discovery-channel-de.png" group-title="DOCUMENTÁRIOS",Discovery Channel
 http://dnslm.online:80/k5p6eg/egmeyw/89913.m3u8
 #EXTINF:-1 tvg-id="DISCHOMEHEALTH" tvg-name="Discovery H&H" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/c51e8ad9500f.png" group-title="DOCUMENTÁRIOS",Discovery H&H
@@ -1920,10 +1892,6 @@ https://tvalese.al.se.leg.br:443/hls/tvalese/1_2/index.m3u8
 https://radiocamaracampinas.com.br/tvaovivo-hls/camara/index.m3u8
 #EXTINF:-1 tvg-id="h-tv-camara-mogi-das-cruzes-sp" tvg-name="TV Câmara Mogi das Cruzes - SP" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-camara-mogi-das-cruzes-sp.png" group-title="NOTÍCIAS",TV Câmara Mogi das Cruzes - SP
 https://tv02.zas.media:1936/cmmc/cmmc/playlist.m3u8
-#EXTINF:-1 tvg-id="h-rtp-noticias-portugal" tvg-name="RTP notícias - Portugal" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" group-title="NOTÍCIAS",RTP notícias - Portugal
-https://streaming-live.rtp.pt/liverepeater/smil:rtpnHD.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h-rtp3-portugal" tvg-name="RTP3 - Portugal" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png" group-title="NOTÍCIAS",RTP3 - Portugal
-https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="TVAPARECIDA" tvg-logo="https://i.imgur.com/NJCEHbQ.png" group-title="RELIGIOSO",TV Aparecida
 http://dnslm.online:80/k5p6eg/egmeyw/90406.m3u8
 #EXTINF:-1 tvg-id="h-santuario-de-aparecida" tvg-logo="https://i.imgur.com/kxrja0X.png" group-title="RELIGIOSO",Santuário de Aparecida
@@ -2861,14 +2829,6 @@ https://video10.logicahost.com.br/canaanews/canaanews/playlist.m3u8
 https://video02.logicahost.com.br/tvdiario/tvdiario/playlist.m3u8
 #EXTINF:-1 tvg-id="h-roraima-tv-rr" tvg-logo="https://i.imgur.com/rTIIYPr.png" group-title="REGIONAIS",Roraima TV - RR
 https://video06.logicahost.com.br/roraimatv/roraimatv/playlist.m3u8
-#EXTINF:-1 tvg-id="h-rtp-madeira-portugal" tvg-name="RTP Madeira - Portugal" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmadeira_2026.png" group-title="REGIONAIS",RTP Madeira - Portugal
-https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h-rtp-acores-portugal" tvg-name="RTP Açores - Portugal" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpacores_2026.png" group-title="REGIONAIS",RTP Açores - Portugal
-https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h-adb-tv-portugal" tvg-name="ADB TV - Portugal" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/adb-tv-portugal.png" group-title="REGIONAIS",ADB TV - Portugal
-https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
-#EXTINF:-1 tvg-id="h-on-fm-portugal" tvg-name="ON FM - Portugal" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/on-fm-portugal.png" group-title="REGIONAIS",ON FM - Portugal
-https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="h-jequie-89-7-fm-jequie-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/dead16317124.png" group-title="RÁDIO",Jequié 89.7 FM | Jequié - BA
 https://jequiefm.streams.com.br/stream?1705506586806
 #EXTINF:-1 tvg-id="h-93-fm-jequie-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/6f448bc1eb0f.png" group-title="RÁDIO",93 FM | Jequié - BA
