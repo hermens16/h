@@ -644,7 +644,7 @@ http://dnslm.online:80/k5p6eg/egmeyw/90362.m3u8
 http://dnslm.online:80/k5p6eg/egmeyw/90366.m3u8
 #EXTINF:-1 tvg-id="TELECINEFUN" tvg-name="Telecine Fun" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/d1a95b9702ed.png" group-title="FILMES",Telecine Fun
 http://dnslm.online:80/k5p6eg/egmeyw/90370.m3u8
-#EXTINF:-1 tvg-id="TELECINEPIPOCA" tvg-name="Telecine Pipoca" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/73c2d899b86b.png" group-title="FILMES",Telecine Pipoca
+#EXTINF:-1 tvg-id="TELECINEPIPOCA" tvg-name="Telecine Pipoca" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/telecine-pipoca.png" group-title="FILMES",Telecine Pipoca
 http://dnslm.online:80/k5p6eg/egmeyw/90374.m3u8
 #EXTINF:-1 tvg-id="TELECINEPREMIUM" tvg-name="Telecine Premium" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/9c0bf7b02eb7.png" group-title="FILMES",Telecine Premium
 http://dnslm.online:80/k5p6eg/egmeyw/90378.m3u8
