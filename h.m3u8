@@ -426,17 +426,17 @@ https://6836041ea1117.streamlock.net/tvgazeta/tvgazeta/playlist.m3u8
 https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tvm-internacional-mocambique" tvg-name="TVM Internacional - Moçambique" tvg-logo="https://i.imgur.com/fRV6p50.png" group-title="TV ABERTA",TVM Internacional - Moçambique
 https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
-#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/f4b9747f1ab9.png" group-title="ESPORTES",ESPN
+#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn.png" group-title="ESPORTES",ESPN
 http://dnslm.online:80/k5p6eg/egmeyw/89962.m3u8
-#EXTINF:-1 tvg-id="ESPN2" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/714fa2daab7c.png" group-title="ESPORTES",ESPN 2
+#EXTINF:-1 tvg-id="ESPN2" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn-2.png" group-title="ESPORTES",ESPN 2
 http://dnslm.online:80/k5p6eg/egmeyw/89970.m3u8
-#EXTINF:-1 tvg-id="ESPN3" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/dca669e37f16.png" group-title="ESPORTES",ESPN 3
+#EXTINF:-1 tvg-id="ESPN3" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn-3.png" group-title="ESPORTES",ESPN 3
 http://dnslm.online:80/k5p6eg/egmeyw/89974.m3u8
-#EXTINF:-1 tvg-id="ESPN4" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/ac72ab502429.png" group-title="ESPORTES",ESPN 4
+#EXTINF:-1 tvg-id="ESPN4" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn-4.png" group-title="ESPORTES",ESPN 4
 http://dnslm.online:80/k5p6eg/egmeyw/95437.m3u8
-#EXTINF:-1 tvg-id="ESPN5" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/5dfdd89447dd.png" group-title="ESPORTES",ESPN 5
+#EXTINF:-1 tvg-id="ESPN5" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn-5.png" group-title="ESPORTES",ESPN 5
 http://dnslm.online:80/k5p6eg/egmeyw/89998.m3u8
-#EXTINF:-1 tvg-id="ESPN6" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/e82f40fb4773.png" group-title="ESPORTES",ESPN 6
+#EXTINF:-1 tvg-id="ESPN6" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn-6.png" group-title="ESPORTES",ESPN 6
 http://dnslm.online:80/k5p6eg/egmeyw/89966.m3u8
 #EXTINF:-1 tvg-id="SPORTV" tvg-name="SporTV" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/039746fe3bbf.png" group-title="ESPORTES",SporTV
 http://dnslm.online:80/k5p6eg/egmeyw/90328.m3u8
