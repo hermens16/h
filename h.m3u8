@@ -1064,33 +1064,33 @@ https://amg00353-amg00353c45-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n1/playli
 https://amg00735-amg00735c49-lg-latam-10821.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamorpielsalvajepor-lglatam/playlist.m3u8
 #EXTINF:-1 tvg-id="h-filmrise-series-gratuitas" tvg-logo="https://image.xumo.com/v1/channels/channel/99992531/400x200.png?type=white_cropped" group-title="SÉRIES",FilmRise Séries Gratuitas
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992531
-#EXTINF:-1 tvg-id="GLOBOPLAYNOVELAS" tvg-name="Globoplay Novelas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/05e7013f5c55.png" group-title="NOVELAS E DORAMAS",Globoplay Novelas
+#EXTINF:-1 tvg-id="GLOBOPLAYNOVELAS" tvg-name="Globoplay Novelas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/05e7013f5c55.png" group-title="NOVELAS & DORAMAS",Globoplay Novelas
 http://dnslm.online:80/k5p6eg/egmeyw/90440.m3u8
-#EXTINF:-1 tvg-id="TNTNOVELAS" tvg-name="TNT Novelas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/4752e383fac6.png" group-title="NOVELAS E DORAMAS",TNT Novelas
+#EXTINF:-1 tvg-id="TNTNOVELAS" tvg-name="TNT Novelas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/4752e383fac6.png" group-title="NOVELAS & DORAMAS",TNT Novelas
 http://dnslm.online:80/k5p6eg/egmeyw/115422.m3u8
-#EXTINF:-1 tvg-id="5f512365abe1f50007d3ff56" tvg-name="Novelas" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG_1785430486083.png" group-title="NOVELAS E DORAMAS",Novelas
+#EXTINF:-1 tvg-id="5f512365abe1f50007d3ff56" tvg-name="Novelas" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG_1785430486083.png" group-title="NOVELAS & DORAMAS",Novelas
 https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
-#EXTINF:-1 tvg-id="691627e4a29a6123e400b3e0" tvg-name="Séries Novelescas" tvg-logo="https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/colorLogoPNG_1764878235665.png" group-title="NOVELAS E DORAMAS",Séries Novelescas
+#EXTINF:-1 tvg-id="691627e4a29a6123e400b3e0" tvg-name="Séries Novelescas" tvg-logo="https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/colorLogoPNG_1764878235665.png" group-title="NOVELAS & DORAMAS",Séries Novelescas
 https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8
-#EXTINF:-1 tvg-id="6a281d2bd1e6d3ba6b553c7c" tvg-name="Novelíssima" tvg-logo="https://images.pluto.tv/channels/6a281d2bd1e6d3ba6b553c7c/colorLogoPNG_1782245265151.png" group-title="NOVELAS E DORAMAS",Novelíssima
+#EXTINF:-1 tvg-id="6a281d2bd1e6d3ba6b553c7c" tvg-name="Novelíssima" tvg-logo="https://images.pluto.tv/channels/6a281d2bd1e6d3ba6b553c7c/colorLogoPNG_1782245265151.png" group-title="NOVELAS & DORAMAS",Novelíssima
 https://jmp2.uk/plu-6a281d2bd1e6d3ba6b553c7c.m3u8
-#EXTINF:-1 tvg-id="6a565d9022790c74de2e98f6" tvg-name="Amor de Aluguel" tvg-logo="https://images.pluto.tv/channels/6a565d9022790c74de2e98f6/colorLogoPNG_1784045368402.png" group-title="NOVELAS E DORAMAS",Amor de Aluguel
+#EXTINF:-1 tvg-id="6a565d9022790c74de2e98f6" tvg-name="Amor de Aluguel" tvg-logo="https://images.pluto.tv/channels/6a565d9022790c74de2e98f6/colorLogoPNG_1784045368402.png" group-title="NOVELAS & DORAMAS",Amor de Aluguel
 https://jmp2.uk/plu-6a565d9022790c74de2e98f6.m3u8
-#EXTINF:-1 tvg-id="69c716efeac9a2720ebcaaff" tvg-name="Grachi" tvg-logo="https://images.pluto.tv/channels/69c716efeac9a2720ebcaaff/colorLogoPNG_1781797595430.png" group-title="NOVELAS E DORAMAS",Grachi
+#EXTINF:-1 tvg-id="69c716efeac9a2720ebcaaff" tvg-name="Grachi" tvg-logo="https://images.pluto.tv/channels/69c716efeac9a2720ebcaaff/colorLogoPNG_1781797595430.png" group-title="NOVELAS & DORAMAS",Grachi
 https://jmp2.uk/plu-69c716efeac9a2720ebcaaff.m3u8
-#EXTINF:-1 tvg-id="h-malhacao-fast" tvg-logo="https://i.ibb.co/6JbJJr29/malhacao-fast-logo-broadcast.png" group-title="NOVELAS E DORAMAS",Malhação Fast
+#EXTINF:-1 tvg-id="h-malhacao-fast" tvg-logo="https://i.ibb.co/6JbJJr29/malhacao-fast-logo-broadcast.png" group-title="NOVELAS & DORAMAS",Malhação Fast
 https://amg00716-globo-amg00716c4-lg-br-9615.playouts.now.amagi.tv/playlist/amg00716-globo-malhacao-lgbr/playlist.m3u8
-#EXTINF:-1 tvg-id="h-reis" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-reis.png" group-title="NOVELAS E DORAMAS",Reis
+#EXTINF:-1 tvg-id="h-reis" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-reis.png" group-title="NOVELAS & DORAMAS",Reis
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/Os_Dez_Mandamentos_BR/Os_Dez_Mandamentos.m3u8
-#EXTINF:-1 tvg-id="h-herdeiros" tvg-logo="http://accio.its-newid.net/channel/newid_207/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS E DORAMAS",Herdeiros
+#EXTINF:-1 tvg-id="h-herdeiros" tvg-logo="http://accio.its-newid.net/channel/newid_207/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS & DORAMAS",Herdeiros
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=theheirs_sbs&channel_id=newid_207&mpf=535f3c0b-39af1962-ed9bf042&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=801199a9-440bd73f-a663d95d-337b4d93
-#EXTINF:-1 tvg-id="h-minha-venus" tvg-logo="http://accio.its-newid.net/channel/newid_205/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS E DORAMAS",Minha Vênus
+#EXTINF:-1 tvg-id="h-minha-venus" tvg-logo="http://accio.its-newid.net/channel/newid_205/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS & DORAMAS",Minha Vênus
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=minhav%C3%AAnus_kbs&channel_id=newid_205&mpf=bd515d27-39af1962-25ecafd7&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=0e36745f-c1f3f5f0-78582ae7-b6836f5c
-#EXTINF:-1 tvg-id="h-misty" tvg-logo="http://accio.its-newid.net/channel/newid_233/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS E DORAMAS",Misty
+#EXTINF:-1 tvg-id="h-misty" tvg-logo="http://accio.its-newid.net/channel/newid_233/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS & DORAMAS",Misty
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=misty_sll&channel_id=newid_233&mpf=7f1fabd1-39af1962-fc89d057&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=39570ca2-77c32342-1202ea99-00b3b9ee
-#EXTINF:-1 tvg-id="h-where-stars-land" tvg-logo="http://accio.its-newid.net/channel/newid_206/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS E DORAMAS",Where Stars Land
+#EXTINF:-1 tvg-id="h-where-stars-land" tvg-logo="http://accio.its-newid.net/channel/newid_206/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS & DORAMAS",Where Stars Land
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=wherestarsland_rakutenviki&channel_id=newid_206&mpf=24580c9d-39af1962-42aa1f2a&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=c7026f52-eb4f4578-c97e2080-9c3fdfd4
-#EXTINF:-1 tvg-id="h-romcom-k-drama" tvg-logo="http://accio.its-newid.net/channel/newid_232/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS E DORAMAS",Romcom K-Drama
+#EXTINF:-1 tvg-id="h-romcom-k-drama" tvg-logo="http://accio.its-newid.net/channel/newid_232/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS & DORAMAS",Romcom K-Drama
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=romcomk-drama&channel_id=newid_232&mpf=08189b47-39af1962-fa97da43&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=7e44fa59-d887b105-7d1f1344-aff72ba9
 #EXTINF:-1 tvg-id="h-chefs-de-alto-nivel-com-gordon-ramsay" tvg-name="Chefs de Alto Nível com Gordon Ramsay" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-chefs-de-alto-nivel-com-gordon-ramsay.png" group-title="REALITY SHOWS",Chefs de Alto Nível com Gordon Ramsay
 http://dnslm.online:80/k5p6eg/egmeyw/508031.m3u8
